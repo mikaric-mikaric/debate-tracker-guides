@@ -40,7 +40,7 @@ Ako sajt prikazuje dugme **Nastavi preko Google naloga** (4), možeš da se prij
 
 ### Jezik i izgled
 
-Dugmad u gornjem desnom uglu svake stranice menjaju jezik i boje. **c** je engleski, **ć** je srpski latinicom, **ћ** je srpski ćirilicom. **Tamna tema** i **Svetla tema** menjaju boje. Sajt pamti oba izbora na ovom uređaju.
+Dugmad u gornjem desnom uglu svake stranice menjaju jezik i boje. **c** je engleski, **ć** je srpski latinicom, **ћ** je srpski ćirilicom. Kvadratno dugme sa mesecom (**Tamna tema**) ili suncem (**Svetla tema**) menja boje. Sajt pamti oba izbora na ovom uređaju.
 
 ![Dugmad za jezik i izgled](../images/sr-Latn/login-tools.png)
 
@@ -118,7 +118,7 @@ Trener tima može biti bilo koji trener ili administrator. Govornik može biti u
 Svaki novi tim počinje sa ovim veštinama, ovim redom. Svaki tim dobija svoju kopiju, pa izmena ove liste ne menja timove koji već postoje.
 
 - **Dodaj veštinu**: dodaje veštinu na kraj.
-- **Pomeri gore** i **Pomeri dole**: menjaju redosled.
+- Strelice (**Pomeri gore** i **Pomeri dole**): menjaju redosled.
 - **Izmeni** i **Obriši**: menjaju ili uklanjaju veštinu.
 
 ![Podrazumevane veštine](../images/sr-Latn/a-defaults.png)
@@ -128,6 +128,8 @@ Svaki novi tim počinje sa ovim veštinama, ovim redom. Svaki tim dobija svoju k
 Otvori tim sa spiska na vrhu ili klikni na njegovo ime na kontrolnoj tabli. Vidiš istu stranicu kao njegov trener, sa svim dugmadima. Za razliku od trenera, možeš da postaviš nivoe i beleške za oba govornika i da ispraviš ili obrišeš bilo koji govor.
 
 ![Postavljanje nivoa za govornika](../images/sr-Latn/a-team.png)
+
+Na kartici **Kalendar** možeš da dodaš, izmeniš i obrišeš planirane turnire za oba govornika, kao i trener.
 
 Uputstva za trenere i za govornike opisuju svaki deo stranice tima.
 
@@ -147,7 +149,7 @@ Crna traka na vrhu svake stranice služi za tvoj nalog. Na telefonu su ista dugm
 
 <img src="../images/sr-Latn/nav-admin.phone.png" alt="Traka na vrhu (na telefonu)" width="260">
 
-- **Jezik i izgled**: dugmad sa slovima i **Tamna tema**, kao na stranici za prijavu.
+- **Jezik i izgled**: dugmad sa slovima i dugme sa mesecom ili suncem, kao na stranici za prijavu.
 - **Spisak timova**: otvara drugi tvoj tim.
 - **Promeni lozinku**: unesi **Trenutna lozinka**, pa novu dva puta. Na ovom uređaju prijava ostaje, a ostali uređaji se odjavljuju.
 - **Odjavi se**: odjava na ovom uređaju.
@@ -166,4 +168,4 @@ Crna traka na vrhu svake stranice služi za tvoj nalog. Na telefonu su ista dugm
 
 ---
 
-*Napisano za Debate tracker 1.15.0. Na slikama su izmišljene osobe i timovi.*
+*Napisano za Debate tracker 1.17.2. Na slikama su izmišljene osobe i timovi.*

@@ -4,4 +4,6 @@ Open a team from the list at the top, or click its name in the control panel. Yo
 
 ![Setting a level for a speaker](shot:a-team)
 
+On the {{Calendar}} tab you can add, change and delete planned tournaments for either speaker, as a coach can.
+
 The coach guide and the speaker guide explain each part of the team page.

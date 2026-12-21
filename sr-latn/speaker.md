@@ -17,6 +17,7 @@ Svaki tim ima jednog trenera i dva govornika. Tvoj partner vidi tvoj napredak i 
 - [Čitaj svoje govore](#čitaj-svoje-govore)
 - [Komentariši govor](#komentariši-govor)
 - [Tvoji rezultati](#tvoji-rezultati)
+- [Kalendar](#kalendar)
 - [Podsetnici imejlom](#podsetnici-imejlom)
 - [Tvoj nalog](#tvoj-nalog)
 - [Zaboravljena lozinka](#zaboravljena-lozinka)
@@ -58,7 +59,7 @@ Ako sajt prikazuje dugme **Nastavi preko Google naloga** (4), možeš da se prij
 
 ### Jezik i izgled
 
-Dugmad u gornjem desnom uglu svake stranice menjaju jezik i boje. **c** je engleski, **ć** je srpski latinicom, **ћ** je srpski ćirilicom. **Tamna tema** i **Svetla tema** menjaju boje. Sajt pamti oba izbora na ovom uređaju.
+Dugmad u gornjem desnom uglu svake stranice menjaju jezik i boje. **c** je engleski, **ć** je srpski latinicom, **ћ** je srpski ćirilicom. Kvadratno dugme sa mesecom (**Tamna tema**) ili suncem (**Svetla tema**) menja boje. Sajt pamti oba izbora na ovom uređaju.
 
 ![Dugmad za jezik i izgled](../images/sr-Latn/login-tools.png)
 
@@ -86,22 +87,23 @@ Ako si u više timova, izaberi tim sa spiska na vrhu stranice. Napredak se čuva
 
 ## Stranica tima
 
-Stranica tima ima četiri kartice:
+Stranica tima ima pet kartica:
 
 - **Trening**: tvoje veštine, debate za gledanje i materijali za učenje.
 - **Govori**: transkripti tvojih govora i govora tvog partnera.
 - **Dodaj govor**: pošalji snimak koji se pretvara u tekst.
 - **Takmičenja**: tvoji rezultati sa sajta Debate Directory.
+- **Kalendar**: turniri, govori sa treninga, rokovi i promene nivoa po danima.
 
-![Četiri kartice](../images/sr-Latn/s-team.png)
+![Pet kartica](../images/sr-Latn/s-team.png)
 
-<img src="../images/sr-Latn/s-team.phone.png" alt="Četiri kartice (na telefonu)" width="260">
+<img src="../images/sr-Latn/s-team.phone.png" alt="Pet kartica (na telefonu)" width="260">
 
 > **Opciono.** Kartica **Takmičenja** postoji samo ako sajt traži rezultate na Debate Directory sajtu.
 
 ## Oceni svoje veštine
 
-Veštine bira trener. Ti postavljaš svoj nivo u svakoj, od 1 do 5.
+Veštine bira trener. Ti postavljaš svoj nivo u svakoj, od 1 do 10.
 
 1. Otvori karticu **Trening**.
 2. U svojoj koloni klikni na polje za svoj nivo. Ponovni klik na isto polje briše ocenu.
@@ -205,6 +207,34 @@ Posle **Pogrešna osoba?** unesi ime kako piše na tabovima ili nalepi link do s
 
 ![Pronalaženje pravog profila](../images/sr-Latn/s-record-profile.png)
 
+## Kalendar
+
+Kartica **Kalendar** prikazuje dva meseca odjednom. Na svakom danu su male oznake za ono što se tog dana desilo ili tada ističe.
+
+![Kalendar](../images/sr-Latn/s-calendar.png)
+
+1. Strelice vode na **Prethodni mesec** i **Sledeći mesec**. Mesec i godinu možeš da izabereš i sa listi između njih. **Danas**, ispod njih, vraća na ovaj mesec.
+2. Klikni na dan da vidiš sve što je tada bilo.
+3. Događaji tog dana su na dnu desne kolone.
+4. **Dodaj planirani turnir**: vidi ispod.
+5. **Oba govornika** ili jedno ime: prikazuje događaje oba govornika ili samo jednog.
+6. Legenda objašnjava oznake. Isključi polje da sakriješ tu vrstu događaja. **Sakrij legendu** skuplja listu.
+
+Kalendar se sam popunjava iz onoga što je već u aplikaciji: turniri iz tvojih snimljenih govora i sa sajta Debate Directory, govori sa treninga (govori bez turnira), rokovi, štiklirane stavke i svaka promena nivoa veštine nagore ili nadole.
+
+### Dodaj turnir na koji planiraš da ideš
+
+1. Klikni na **Dodaj planirani turnir**.
+2. Upiši naziv turnira (**Turnir**) i **Prvi dan**. Dodaj **Poslednji dan (nije obavezno)** ako traje više od jednog dana.
+3. Ostavi štiklirano **Dodaj i u kalendar partnera** ako idete oboje.
+4. Klikni na **Sačuvaj**.
+
+![Dodavanje planiranog turnira](../images/sr-Latn/s-plan.png)
+
+Da ga izmeniš ili ukloniš, klikni na njegov dan, pa na **Izmeni** ili **Obriši**. To može i tvoj trener. Kada snimiš govore sa turnira u tim danima, pravi turnir zauzima mesto planiranog.
+
+![Planirani turnir na svom danu](../images/sr-Latn/s-plan-day.png)
+
 ## Podsetnici imejlom
 
 > **Opciono.** Samo na sajtovima koji šalju imejl.
@@ -221,7 +251,7 @@ Crna traka na vrhu svake stranice služi za tvoj nalog. Na telefonu su ista dugm
 
 <img src="../images/sr-Latn/nav.phone.png" alt="Traka na vrhu (na telefonu)" width="260">
 
-- **Jezik i izgled**: dugmad sa slovima i **Tamna tema**, kao na stranici za prijavu.
+- **Jezik i izgled**: dugmad sa slovima i dugme sa mesecom ili suncem, kao na stranici za prijavu.
 - **Spisak timova**: otvara drugi tvoj tim.
 - **Promeni lozinku**: unesi **Trenutna lozinka**, pa novu dva puta. Na ovom uređaju prijava ostaje, a ostali uređaji se odjavljuju.
 - **Odjavi se**: odjava na ovom uređaju.
@@ -240,4 +270,4 @@ Crna traka na vrhu svake stranice služi za tvoj nalog. Na telefonu su ista dugm
 
 ---
 
-*Napisano za Debate tracker 1.15.0. Na slikama su izmišljene osobe i timovi.*
+*Napisano za Debate tracker 1.17.2. Na slikama su izmišljene osobe i timovi.*

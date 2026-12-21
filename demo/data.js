@@ -35,7 +35,7 @@ const TEXT = {
       { link: 'https://example.com/guides/extensions', comment: 'How to write an extension in closing half' },
       { link: 'https://example.com/guides/poi', comment: 'Points of information: when to offer and when to accept' },
     ],
-    tournament: 'Belgrade Open', practice: '',
+    tournament: 'Belgrade Open', planned: 'Novi Sad Cup', practice: '',
     motions: ['This House would make voting compulsory', 'This House would abolish homework in primary schools'],
     transcript: [
       'Thank you, Speaker. Today we are talking about a democracy where only some people vote, and why that should worry everyone in this room.',
@@ -67,7 +67,7 @@ const TEXT = {
       { link: 'https://example.com/guides/extensions', comment: 'Kako da napišeš ekstenziju u drugoj polovini' },
       { link: 'https://example.com/guides/poi', comment: 'Informativna pitanja: kada da ih postaviš, a kada da ih prihvatiš' },
     ],
-    tournament: 'Beogradski open', practice: '',
+    tournament: 'Beogradski open', planned: 'Novosadski kup', practice: '',
     motions: ['Ovaj dom bi uveo obavezno glasanje', 'Ovaj dom bi ukinuo domaće zadatke u osnovnim školama'],
     transcript: [
       'Hvala, predsedavajuća. Danas govorimo o demokratiji u kojoj glasaju samo neki, i zašto to treba da brine sve u ovoj sali.',

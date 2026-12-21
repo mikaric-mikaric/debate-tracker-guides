@@ -35,8 +35,8 @@ module.exports = [
   { id: 'reminders', as: 'ana', go: h => h.team('sava'), do: p => p.click('#remind'), clip: dlg, mark: () => ['#f-on'] },
 
   /* ---------- speaker ---------- */
-  { id: 's-team', as: 'ana', go: h => h.team('sava'), clip: ['#view header h1', '#view .views'], mark: () => ['#view-training', '#view-speeches', '#view-upload', '#view-record'], phone: true },
-  { id: 's-skills', as: 'ana', go: h => h.team('sava'), clip: firstSkill, mark: h => [`#l${h.ids.skills[0]}-${h.ids.ana}-4`, `#n${h.ids.skills[0]}-${h.ids.ana}`], phone: true },
+  { id: 's-team', as: 'ana', go: h => h.team('sava'), clip: ['#view header h1', '#view .views'], mark: () => ['#view-training', '#view-speeches', '#view-upload', '#view-record', '#view-calendar'], phone: true },
+  { id: 's-skills', as: 'ana', go: h => h.team('sava'), clip: firstSkill, mark: h => [`#l${h.ids.skills[0]}-${h.ids.ana}-8`, `#n${h.ids.skills[0]}-${h.ids.ana}`], phone: true },
   { id: 's-due', as: 'ana', go: h => h.team('sava'), clip: '#due' },
   { id: 's-tick', as: 'ana', go: h => h.team('sava'), clip: ['#lists section:has(#prog-debates) h2', firstDebate], mark: () => [`${firstDebate} .tick >> nth=0`, '#tabs-debates'], phone: true },
   { id: 's-upload', as: 'ana', go: h => h.team('sava'),
@@ -51,6 +51,11 @@ module.exports = [
   { id: 's-record', as: 'ana', go: h => h.team('sava'), do: async (p, h) => { await h.tab(p, 'record'); await p.waitForSelector('#record dl'); }, clip: ['#record section >> nth=0 >> h2', '#record section >> nth=0 >> dl'], mark: h => [`#dir-up-${h.ids.ana}`, `#dir-${h.ids.ana}`] },
   { id: 's-record-profile', as: 'ana', go: h => h.team('sava'), do: async (p, h) => { await h.tab(p, 'record'); await p.click(`#dir-${h.ids.ana}`); }, clip: dlg },
   { id: 's-no-team', as: 'nina', clip: ['#view h1', '#view .empty'] },
+
+  { id: 's-calendar', as: 'ana', go: h => h.team('sava'), do: (p, h) => h.calendar(p, h.day(-13)), clip: '.cal', numbers: true,
+    mark: h => ['.cal-nav', `#day-${h.day(-13)}`, '#cal-day', '#add-plan', '.cal-side .tabs', '#cal-legend'] },
+  { id: 's-plan', as: 'ana', go: h => h.team('sava'), do: async (p, h) => { await h.calendar(p, h.day(5)); await p.click('#add-plan'); }, clip: dlg, mark: () => ['#p-name', '#p-start', '#p-end', '#p-partner'] },
+  { id: 's-plan-day', as: 'ana', go: h => h.team('sava'), do: (p, h) => h.calendar(p, h.day(5)), clip: '#cal-day', mark: () => ['[id^=plan-e-]', '[id^=plan-d-]'] },
 
   /* ---------- coach ---------- */
   { id: 'k-nav', as: 'coach', go: h => h.team('sava'), clip: '#nav', mark: () => ['#team', '#new-team'], phone: true },
@@ -73,6 +78,9 @@ module.exports = [
   { id: 'k-feedback', as: 'coach', go: h => h.team('sava'), do: (p, h) => h.openSpeech(p), clip: ['.talk-head h2', '.notes-row'], mark: () => ['#note-coach'] },
   { id: 'k-whole', as: 'coach', go: h => h.team('sava'), do: (p, h) => h.openSpeech(p), clip: '.whole', mark: h => [`#c-add-${h.ids.speech}`] },
 
+  { id: 'k-calendar', as: 'coach', go: h => h.team('sava'), do: (p, h) => h.calendar(p, h.day(5)), clip: '.cal-side', mark: () => ['#add-plan', '.cal-side .tabs', '#cal-day'] },
+  { id: 'k-plan', as: 'coach', go: h => h.team('sava'), do: async (p, h) => { await h.calendar(p); await p.click('#add-plan'); }, clip: dlg, mark: () => ['#p-user', '#p-partner'] },
+
   /* ---------- admin ---------- */
   { id: 'a-panel', as: 'admin', go: '#admin', height: { desktop: 720 }, mark: () => ['#panel', '#team'], phone: true },
   { id: 'a-teams', as: 'admin', go: '#admin', clip: 'section:has(#add-team)', mark: () => ['#add-team', `${teamRow('Sava')} a`, `${teamRow('Sava')} button >> nth=0`, `${teamRow('Sava')} button >> nth=1`] },
@@ -85,7 +93,7 @@ module.exports = [
   { id: 'a-edit-person', as: 'admin', go: '#admin', do: p => p.click(`${peopleRow('Ana Petrović')} button >> nth=0`), clip: dlg, mark: () => ['#f-role'] },
   { id: 'a-reset', as: 'admin', go: '#admin', do: p => p.click(`${peopleRow('Luka Jovanović')} button >> nth=1`), clip: dlg },
   { id: 'a-backup', as: 'admin', go: '#admin', clip: ['section:has(#add-user) h2', '#add-user', '#test-mail'], mark: () => ['#backup', '#test-mail'] },
-  { id: 'a-team', as: 'admin', go: h => h.team('sava'), clip: [firstSkill], mark: h => [`#l${h.ids.skills[0]}-${h.ids.luka}-3`, `#n${h.ids.skills[0]}-${h.ids.luka}`] },
+  { id: 'a-team', as: 'admin', go: h => h.team('sava'), clip: [firstSkill], mark: h => [`#l${h.ids.skills[0]}-${h.ids.luka}-5`, `#n${h.ids.skills[0]}-${h.ids.luka}`] },
   // Adds Sara for real, to show the temporary password
   { id: 'a-temp-password', as: 'admin', go: '#admin', changes: true,
     do: async p => { await p.click('#add-user'); await p.fill('#f-name', 'Sara Ristić'); await p.fill('#f-email', 'sara@example.com'); await p.click('#save'); await p.waitForSelector('#dlg[open] #dtext:not(:empty)'); await p.waitForTimeout(300); },

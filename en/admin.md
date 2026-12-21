@@ -40,7 +40,7 @@ If your site shows **Continue with Google** (4), you can sign in with your Googl
 
 ### Language and theme
 
-The buttons at the top right of every page switch the language and the colours. **c** is English, **ć** is Serbian in Latin script, **ћ** is Serbian in Cyrillic script. **Dark theme** and **Light theme** switch the colours. The site remembers both on this device.
+The buttons at the top right of every page switch the language and the colours. **c** is English, **ć** is Serbian in Latin script, **ћ** is Serbian in Cyrillic script. The square button with a moon (**Dark theme**) or a sun (**Light theme**) switches the colours. The site remembers both on this device.
 
 ![Language and theme buttons](../images/en/login-tools.png)
 
@@ -118,7 +118,7 @@ Any coach or admin can be a team's coach. A speaker can be in many teams.
 Every new team starts with these skills, in this order. Each team gets its own copy, so changing this list does not change teams that already exist.
 
 - **Add skill**: adds a skill at the end.
-- **Move up** and **Move down**: change the order.
+- The arrows (**Move up** and **Move down**): change the order.
 - **Edit** and **Delete**: change or remove a skill.
 
 ![Default skills](../images/en/a-defaults.png)
@@ -128,6 +128,8 @@ Every new team starts with these skills, in this order. Each team gets its own c
 Open a team from the list at the top, or click its name in the control panel. You see the same page as its coach, with all buttons. Unlike a coach, you can also set either speaker's skill levels and notes, and correct or delete any speech.
 
 ![Setting a level for a speaker](../images/en/a-team.png)
+
+On the **Calendar** tab you can add, change and delete planned tournaments for either speaker, as a coach can.
 
 The coach guide and the speaker guide explain each part of the team page.
 
@@ -147,7 +149,7 @@ The black bar at the top of every page holds your account. On a phone, the same 
 
 <img src="../images/en/nav-admin.phone.png" alt="The bar at the top (on a phone)" width="260">
 
-- **Language and theme**: the letter buttons and **Dark theme**, as on the sign-in page.
+- **Language and theme**: the letter buttons and the moon or sun button, as on the sign-in page.
 - **Team list**: opens another of your teams.
 - **Change password**: enter the **Current password**, then the new one twice. You stay signed in here, and your other devices are signed out.
 - **Sign out**: signs you out on this device.
@@ -166,4 +168,4 @@ The black bar at the top of every page holds your account. On a phone, the same 
 
 ---
 
-*Written for Debate tracker 1.15.0. The pictures show made-up people and teams.*
+*Written for Debate tracker 1.17.2. The pictures show made-up people and teams.*

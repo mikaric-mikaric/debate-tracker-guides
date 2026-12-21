@@ -16,6 +16,7 @@ Each team has one coach and two speakers. You can coach many teams. You set the 
 - [Upload a speech for a pupil](#upload-a-speech-for-a-pupil)
 - [Give feedback on a speech](#give-feedback-on-a-speech)
 - [Competition records](#competition-records)
+- [Calendar](#calendar)
 - [Your account](#your-account)
 - [Forgot your password](#forgot-your-password)
 
@@ -56,7 +57,7 @@ If your site shows **Continue with Google** (4), you can sign in with your Googl
 
 ### Language and theme
 
-The buttons at the top right of every page switch the language and the colours. **c** is English, **ć** is Serbian in Latin script, **ћ** is Serbian in Cyrillic script. **Dark theme** and **Light theme** switch the colours. The site remembers both on this device.
+The buttons at the top right of every page switch the language and the colours. **c** is English, **ć** is Serbian in Latin script, **ћ** is Serbian in Cyrillic script. The square button with a moon (**Dark theme**) or a sun (**Light theme**) switches the colours. The site remembers both on this device.
 
 ![Language and theme buttons](../images/en/login-tools.png)
 
@@ -103,7 +104,7 @@ The buttons are at the top right of the team page.
 
 ## Skills
 
-Skills are the rows on the **Training** tab. You choose them; each speaker sets their own level from 1 to 5.
+Skills are the rows on the **Training** tab. You choose them; each speaker sets their own level from 1 to 10.
 
 - **Add skill**: under the list.
 - **Edit** and **Delete**: under each skill's name. Deleting a skill deletes both speakers' levels and notes for it.
@@ -189,6 +190,22 @@ To comment on the whole speech, click **Add feedback** at the bottom.
 
 The **Competition record** tab shows each speaker's results from Debate Directory side by side: speaker points, rating and charts over time. Names are matched automatically. If a record belongs to someone else, ask the speaker to click **Wrong person?** on their own page.
 
+## Calendar
+
+The **Calendar** tab shows two months of the team's events: tournaments, practice speeches, due dates, ticked items and level changes. Click a day to see what is on it. The speaker guide explains each part.
+
+As a coach you can:
+
+- Show one speaker's events by clicking their name, or both with **Both speakers**.
+- Add a tournament the speakers plan to go to with **Add planned tournament**.
+- Change or delete any planned tournament: click its day, then **Edit** or **Delete**.
+
+![The calendar's side column](../images/en/k-calendar.png)
+
+When you add a planned tournament, choose the **Speaker**. Leave **Also add it for the other speaker** ticked to add it for both.
+
+![Adding a planned tournament for a speaker](../images/en/k-plan.png)
+
 ## Your account
 
 The black bar at the top of every page holds your account. On a phone, the same buttons sit in two or three rows.
@@ -197,7 +214,7 @@ The black bar at the top of every page holds your account. On a phone, the same 
 
 <img src="../images/en/nav-coach.phone.png" alt="The bar at the top (on a phone)" width="260">
 
-- **Language and theme**: the letter buttons and **Dark theme**, as on the sign-in page.
+- **Language and theme**: the letter buttons and the moon or sun button, as on the sign-in page.
 - **Team list**: opens another of your teams.
 - **Change password**: enter the **Current password**, then the new one twice. You stay signed in here, and your other devices are signed out.
 - **Sign out**: signs you out on this device.
@@ -216,4 +233,4 @@ The black bar at the top of every page holds your account. On a phone, the same 
 
 ---
 
-*Written for Debate tracker 1.15.0. The pictures show made-up people and teams.*
+*Written for Debate tracker 1.17.2. The pictures show made-up people and teams.*

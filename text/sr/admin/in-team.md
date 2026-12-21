@@ -4,4 +4,6 @@ Otvori tim sa spiska na vrhu ili klikni na njegovo ime na kontrolnoj tabli. Vidi
 
 ![Postavljanje nivoa za govornika](shot:a-team)
 
+Na kartici {{Calendar}} možeš da dodaš, izmeniš i obrišeš planirane turnire za oba govornika, kao i trener.
+
 Uputstva za trenere i za govornike opisuju svaki deo stranice tima.

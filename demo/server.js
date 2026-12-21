@@ -84,11 +84,18 @@ async function seed(base, dir, lang) {
   const done = (who, list, n, ago) => as[who]('PUT', `/items/${find(list, (list === deb ? T.debates : T.materials)[n].link)}/done/${id[who]}`, { date: daysFromNow(-ago) });
   await done('ana', deb, 1, 4); await done('ana', deb, 2, 9); await done('ana', mat, 0, 2); await done('ana', mat, 1, 6);
   await done('luka', deb, 2, 8); await done('luka', mat, 1, 5);
-  const levels = { ana: [3, 4, 2, 3, 4], luka: [2, 3, 3, 4, 2] };
+  const levels = { ana: [6, 8, 4, 7, 8], luka: [4, 6, 7, 8, 5] };
   for (const who of ['ana', 'luka']) for (const [i, s] of team.skills.entries()) await as[who]('PUT', `/skills/${s.id}/levels/${id[who]}`, { level: levels[who][i], note: T.notes[who][i] || '' });
+  // Level changes for the calendar: the first levels three weeks ago, then a few changes since
+  db.exec(`UPDATE level_changes SET at = ${Date.now() - 21 * 864e5}`);
+  const change = async (who, i, level, ago) => {
+    await as[who]('PUT', `/skills/${team.skills[i].id}/levels/${id[who]}`, { level, note: T.notes[who][i] || '' });
+    db.exec(`UPDATE level_changes SET at = ${Date.now() - ago * 864e5} WHERE id = (SELECT max(id) FROM level_changes)`);
+  };
+  await change('ana', 2, 5, 9); await change('ana', 0, 7, 4); await change('luka', 4, 4, 6); await change('luka', 1, 7, 2);
 
   // Speeches. The fake transcriber gives back the uploaded text, so the "recording" is the transcript.
-  const tdate = daysFromNow(-24), speechLang = lang === 'en' ? 'en' : 'sr';
+  const tdate = daysFromNow(-12), speechLang = lang === 'en' ? 'en' : 'sr';
   const speak = async (who, details, paragraphs, extra = {}) => {
     const { id: s } = await as[who]('POST', `/teams/${sava}/speeches`, { ...details, language: speechLang, ...extra });
     await as[who]('PUT', `/speeches/${s}/audio`, null, paragraphs.join('\n\n'));
@@ -103,6 +110,9 @@ async function seed(base, dir, lang) {
   await as.coach('PATCH', '/speeches/' + main, { coach: T.coachNote });
   for (const [p, who, text] of T.comments) await as[who]('POST', `/speeches/${main}/comments`, { text, paragraph: p });
   await as.coach('POST', `/speeches/${main}/comments`, { text: T.general, paragraph: null });
+
+  // A tournament both speakers plan to go to
+  await as.ana('POST', `/teams/${sava}/plans`, { name: T.planned, start: daysFromNow(5), end: daysFromNow(6), partner: true });
 
   // Wait for the Debate Directory lookup
   for (let i = 0; i < 100; i++) { const r = (await as.coach('GET', '/teams/' + sava)).records; if (r && Object.values(r).every(x => x.status !== 'pending')) break; await wait(200); }

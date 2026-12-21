@@ -3,7 +3,7 @@
 Every new team starts with these skills, in this order. Each team gets its own copy, so changing this list does not change teams that already exist.
 
 - {{Add skill}}: adds a skill at the end.
-- {{Move up}} and {{Move down}}: change the order.
+- The arrows ({{Move up}} and {{Move down}}): change the order.
 - {{Edit}} and {{Delete}}: change or remove a skill.
 
 ![Default skills](shot:a-defaults)

@@ -1,6 +1,6 @@
 ## Veštine
 
-Veštine su redovi na kartici {{Training}}. Ti ih biraš, a svaki govornik sam postavlja svoj nivo od 1 do 5.
+Veštine su redovi na kartici {{Training}}. Ti ih biraš, a svaki govornik sam postavlja svoj nivo od 1 do 10.
 
 - {{Add skill}}: ispod spiska.
 - {{Edit}} i {{Delete}}: ispod imena svake veštine. Brisanje veštine briše i nivoe i beleške oba govornika za nju.

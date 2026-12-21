@@ -1,6 +1,6 @@
 ## Oceni svoje veštine
 
-Veštine bira trener. Ti postavljaš svoj nivo u svakoj, od 1 do 5.
+Veštine bira trener. Ti postavljaš svoj nivo u svakoj, od 1 do 10.
 
 1. Otvori karticu {{Training}}.
 2. U svojoj koloni klikni na polje za svoj nivo. Ponovni klik na isto polje briše ocenu.

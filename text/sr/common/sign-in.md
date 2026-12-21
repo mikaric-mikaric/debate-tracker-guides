@@ -11,6 +11,6 @@ Ako sajt prikazuje dugme {{Continue with Google}} (4), možeš da se prijaviš i
 
 ### Jezik i izgled
 
-Dugmad u gornjem desnom uglu svake stranice menjaju jezik i boje. **c** je engleski, **ć** je srpski latinicom, **ћ** je srpski ćirilicom. {{Dark theme}} i {{Light theme}} menjaju boje. Sajt pamti oba izbora na ovom uređaju.
+Dugmad u gornjem desnom uglu svake stranice menjaju jezik i boje. **c** je engleski, **ć** je srpski latinicom, **ћ** je srpski ćirilicom. Kvadratno dugme sa mesecom ({{Dark theme}}) ili suncem ({{Light theme}}) menja boje. Sajt pamti oba izbora na ovom uređaju.
 
 ![Dugmad za jezik i izgled](shot:login-tools)

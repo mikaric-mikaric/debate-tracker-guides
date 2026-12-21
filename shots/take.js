@@ -6,7 +6,7 @@
 //   npm run shots -- --lang en           one language
 const fs = require('node:fs'), path = require('node:path');
 const { chromium } = require('playwright');
-const { start, APP, PEOPLE, NEW_PERSON, PASSWORD, TEAMS, textsFor } = require('../demo/server');
+const { start, APP, PEOPLE, NEW_PERSON, PASSWORD, TEAMS, textsFor, daysFromNow } = require('../demo/server');
 const Lang = require(path.join(APP, 'public', 'lang.js'));
 const SHOTS = require('./list');
 
@@ -105,6 +105,16 @@ function helpers(server, lang, device) {
     person: k => PEOPLE[k].name,
     async openSpeech(p, id = ids.speech) { await p.click('#view-speeches'); await p.waitForSelector('#recent-' + id); await p.click('#recent-' + id); await p.waitForSelector('#back-talk'); },
     async tab(p, v) { await p.click('#view-' + v); await p.waitForTimeout(300); },
+    day: daysFromNow, // a date n days from today, as the demo data uses
+    // Opens the Calendar so that the tournament 12 days ago and the planned one in 5 days both show, then picks a day
+    async calendar(p, pick) {
+      await p.click('#view-calendar'); await p.waitForSelector('#cal-month');
+      const first = daysFromNow(-12).slice(0, 7);
+      await p.selectOption('#cal-year', first.slice(0, 4)); await p.waitForTimeout(400);
+      await p.selectOption('#cal-month', first.slice(5)); await p.waitForTimeout(400);
+      await p.waitForSelector('#day-' + first + '-01');
+      if (pick) { await p.click('#day-' + pick); await p.waitForTimeout(200); }
+    },
   };
 }
 

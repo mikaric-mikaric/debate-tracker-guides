@@ -17,6 +17,7 @@ Each team has one coach and two speakers. Your partner sees your progress and yo
 - [Read your speeches](#read-your-speeches)
 - [Comment on a speech](#comment-on-a-speech)
 - [Your competition record](#your-competition-record)
+- [Calendar](#calendar)
 - [Email reminders](#email-reminders)
 - [Your account](#your-account)
 - [Forgot your password](#forgot-your-password)
@@ -58,7 +59,7 @@ If your site shows **Continue with Google** (4), you can sign in with your Googl
 
 ### Language and theme
 
-The buttons at the top right of every page switch the language and the colours. **c** is English, **ć** is Serbian in Latin script, **ћ** is Serbian in Cyrillic script. **Dark theme** and **Light theme** switch the colours. The site remembers both on this device.
+The buttons at the top right of every page switch the language and the colours. **c** is English, **ć** is Serbian in Latin script, **ћ** is Serbian in Cyrillic script. The square button with a moon (**Dark theme**) or a sun (**Light theme**) switches the colours. The site remembers both on this device.
 
 ![Language and theme buttons](../images/en/login-tools.png)
 
@@ -86,22 +87,23 @@ If you are in more than one team, choose the team in the list at the top of the 
 
 ## Your team page
 
-Your team page has four tabs:
+Your team page has five tabs:
 
 - **Training**: your skills, debates to watch and learning materials.
 - **Speeches**: the transcripts of your and your partner's speeches.
 - **Upload speech**: send a recording to be turned into text.
 - **Competition record**: your results from Debate Directory.
+- **Calendar**: tournaments, practice speeches, due dates and level changes by day.
 
-![The four tabs](../images/en/s-team.png)
+![The five tabs](../images/en/s-team.png)
 
-<img src="../images/en/s-team.phone.png" alt="The four tabs (on a phone)" width="260">
+<img src="../images/en/s-team.phone.png" alt="The five tabs (on a phone)" width="260">
 
 > **Optional.** **Competition record** shows only if the site looks up records on Debate Directory.
 
 ## Rate your skills
 
-Your coach chooses the skills. You set your own level in each, from 1 to 5.
+Your coach chooses the skills. You set your own level in each, from 1 to 10.
 
 1. Open the **Training** tab.
 2. In your column, click the block for your level. Click the same block again to clear it.
@@ -205,6 +207,34 @@ After **Wrong person?**, enter your name as it appears on tabs, or paste the lin
 
 ![Finding the right profile](../images/en/s-record-profile.png)
 
+## Calendar
+
+The **Calendar** tab shows two months at once. Each day has small marks for what happened or is due that day.
+
+![The calendar](../images/en/s-calendar.png)
+
+1. The arrows go to the **Previous month** and the **Next month**. You can also choose a month and a year from the lists between them. **Today**, under them, goes back to this month.
+2. Click a day to see everything on it.
+3. That day's events show at the bottom of the right column.
+4. **Add planned tournament**: see below.
+5. **Both speakers** or one name: show both speakers' events, or one speaker's.
+6. The legend explains the marks. Clear a box to hide that kind of event. **Hide legend** folds the list away.
+
+The calendar fills itself from what is already in the app: tournaments from your recorded speeches and from Debate Directory, practice speeches (speeches with no tournament), due dates, ticked items, and each time a skill level went up or down.
+
+### Add a tournament you plan to go to
+
+1. Click **Add planned tournament**.
+2. Enter the **Tournament** name and the **First day**. Add the **Last day (optional)** if it lasts more than one day.
+3. Leave **Also add it to my partner's calendar** ticked if you both go.
+4. Click **Save**.
+
+![Adding a planned tournament](../images/en/s-plan.png)
+
+To change or remove it, click its day, then **Edit** or **Delete**. Your coach can change it too. Once you record speeches from a tournament on those days, the real tournament takes the planned one's place.
+
+![A planned tournament on its day](../images/en/s-plan-day.png)
+
 ## Email reminders
 
 > **Optional.** Only on sites that send email.
@@ -221,7 +251,7 @@ The black bar at the top of every page holds your account. On a phone, the same 
 
 <img src="../images/en/nav.phone.png" alt="The bar at the top (on a phone)" width="260">
 
-- **Language and theme**: the letter buttons and **Dark theme**, as on the sign-in page.
+- **Language and theme**: the letter buttons and the moon or sun button, as on the sign-in page.
 - **Team list**: opens another of your teams.
 - **Change password**: enter the **Current password**, then the new one twice. You stay signed in here, and your other devices are signed out.
 - **Sign out**: signs you out on this device.
@@ -240,4 +270,4 @@ The black bar at the top of every page holds your account. On a phone, the same 
 
 ---
 
-*Written for Debate tracker 1.15.0. The pictures show made-up people and teams.*
+*Written for Debate tracker 1.17.2. The pictures show made-up people and teams.*

@@ -1,15 +1,21 @@
 {
   "_": "Which sections make up each guide, in order. A section is a file in text/<language>/. shot:@nav in a section means the picture named under vars.",
   "speaker": {
-    "vars": { "nav": "nav" },
-    "sections": ["speaker/intro", "common/sign-up", "common/confirm-email", "common/sign-in", "common/first-password", "speaker/join", "speaker/team", "speaker/skills", "speaker/tasks", "speaker/upload", "speaker/speeches", "speaker/comments", "speaker/record", "speaker/reminders", "common/account", "common/forgot"]
+    "vars": {
+      "nav": "nav"
+    },
+    "sections": ["speaker/intro", "common/sign-up", "common/confirm-email", "common/sign-in", "common/first-password", "speaker/join", "speaker/team", "speaker/skills", "speaker/tasks", "speaker/upload", "speaker/speeches", "speaker/comments", "speaker/record", "speaker/calendar", "speaker/reminders", "common/account", "common/forgot"]
   },
   "coach": {
-    "vars": { "nav": "nav-coach" },
-    "sections": ["coach/intro", "common/sign-up", "common/confirm-email", "common/sign-in", "common/first-password", "coach/create-team", "coach/edit-team", "coach/skills", "coach/tasks", "coach/upload", "coach/feedback", "coach/record", "common/account", "common/forgot"]
+    "vars": {
+      "nav": "nav-coach"
+    },
+    "sections": ["coach/intro", "common/sign-up", "common/confirm-email", "common/sign-in", "common/first-password", "coach/create-team", "coach/edit-team", "coach/skills", "coach/tasks", "coach/upload", "coach/feedback", "coach/record", "coach/calendar", "common/account", "common/forgot"]
   },
   "admin": {
-    "vars": { "nav": "nav-admin" },
+    "vars": {
+      "nav": "nav-admin"
+    },
     "sections": ["admin/intro", "common/sign-in", "common/first-password", "admin/people", "admin/teams", "admin/defaults", "admin/in-team", "admin/backup", "common/account", "common/forgot"]
   }
 }

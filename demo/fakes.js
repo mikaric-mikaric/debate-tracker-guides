@@ -39,6 +39,8 @@ function directoryData(names) {
   const tags = ['Economics', 'Education', 'International relations', 'Philosophy', 'Politics'];
   const tour = ['Novi Sad Open', 'Zagreb IV', 'Ljubljana Open', 'Belgrade Open', 'Sarajevo IV', 'Skopje Cup', 'Budapest Open', 'Vienna IV', 'Podgorica Open'];
   const dates = ['2024-03-02', '2024-05-18', '2024-10-12', '2025-01-25', '2025-04-05', '2025-06-21', '2025-10-18', '2026-02-07', '2026-05-16'];
+  // The last tournament is recent, so it shows on the calendar next to the speeches recorded there
+  dates[dates.length - 1] = new Date(Date.now() - 13 * 864e5).toISOString().slice(0, 10);
   const tournaments = tour.map((n, i) => ({ i, n, d: dates[i], rounds: [0, 1, 2, 3, 4].map(r => [r + 1, 'P', 'R' + (r + 1), null, '', [{ t: 'm', tg: [(i + r) % tags.length] }]]) }));
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const players = [], board = [], careers = {}, curves = {};
