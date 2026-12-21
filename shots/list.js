@@ -1,0 +1,93 @@
+'use strict';
+// Every screenshot in the guides. A guide shows one with ![alt](shot:<id>).
+//   id      the file name in images/<language>/
+//   as      who is signed in: a key of PEOPLE in demo/data.js, 'new' for the person the admin added, or nothing
+//   go      the page: a hash such as '#admin', or h => ... for one that needs an id
+//   do      steps before the picture: async (page, h) => ...
+//   clip    what the picture shows: one selector, or several for the area that covers all of them. Nothing: the top of the page
+//   mark    h => [selectors] of what to click. Each gets a box in the hot colour
+//   numbers true: the marks get numbers 1, 2, 3 in the order given, for steps the text numbers too
+//   phone   true: also taken on a phone
+//   changes true: it changes data, so it is taken after the others
+// h: ids (of the demo data), t('English text') (the app's words), team('sava'), openSpeech(page), tab(page, 'speeches')
+// Selectors are Playwright selectors, so 'text=...' and '>> nth=0' work too.
+
+const dlg = '#dlg';
+const firstSkill = '#skills > li:first-child', lastSkill = '#skills > li:nth-child(5)';
+const firstDebate = '#list-debates > li:first-child';
+const peopleRow = name => `section:has(#add-user) tbody tr:has-text("${name}")`;
+const teamRow = name => `section:has(#add-team) tbody tr:has-text("${name}")`;
+const FAKE_FILE = { name: 'round-3-pm.mp3', mimeType: 'audio/mpeg', buffer: Buffer.from('demo') };
+
+module.exports = [
+  /* ---------- everyone ---------- */
+  { id: 'login',  numbers: true,clip: '#login form', pad: 28, mark: () => ['#u', '#p', '#login .main', '#login .google'], phone: true },
+  { id: 'login-tools', clip: '#login-tools', mark: () => ['#login-tools .lang', '#login-tools .theme'], pad: 14 },
+  { id: 'login-links', clip: '#login form', pad: 28, mark: () => ['#login button.alt:not(#forgot)', '#forgot'] },
+  { id: 'signup', do: p => p.click('#login button.alt:not(#forgot)'), clip: '#login form', pad: 28, mark: () => ['#sr', '#login .main'] },
+  { id: 'forgot', do: p => p.click('#forgot'), clip: '#login form', pad: 28, mark: () => ['#fe', '#login .main'] },
+  { id: 'first-password', numbers: true, as: 'new', clip: '#login form', pad: 28, mark: () => ['#pc', '#pn', '#pn2', '#login .main'] },
+  { id: 'confirm-notice', as: 'tara', clip: ['#notice', '#view h1', '#view .empty'], mark: () => ['#notice-send'] },
+  { id: 'nav', as: 'ana', go: h => h.team('sava'), clip: '#nav', mark: () => ['#nav .lang', '#nav .theme', '#team', '#remind', '#pw', '#out'], phone: true },
+  { id: 'nav-coach', as: 'coach', go: h => h.team('sava'), clip: '#nav', mark: () => ['#nav .lang', '#nav .theme', '#team', '#pw', '#out'], phone: true },
+  { id: 'nav-admin', as: 'admin', go: '#admin', clip: '#nav', mark: () => ['#nav .lang', '#nav .theme', '#team', '#pw', '#out'], phone: true },
+  { id: 'change-password', as: 'ana', go: h => h.team('sava'), do: p => p.click('#pw'), clip: dlg },
+  { id: 'reminders', as: 'ana', go: h => h.team('sava'), do: p => p.click('#remind'), clip: dlg, mark: () => ['#f-on'] },
+
+  /* ---------- speaker ---------- */
+  { id: 's-team', as: 'ana', go: h => h.team('sava'), clip: ['#view header h1', '#view .views'], mark: () => ['#view-training', '#view-speeches', '#view-upload', '#view-record'], phone: true },
+  { id: 's-skills', as: 'ana', go: h => h.team('sava'), clip: firstSkill, mark: h => [`#l${h.ids.skills[0]}-${h.ids.ana}-4`, `#n${h.ids.skills[0]}-${h.ids.ana}`], phone: true },
+  { id: 's-due', as: 'ana', go: h => h.team('sava'), clip: '#due' },
+  { id: 's-tick', as: 'ana', go: h => h.team('sava'), clip: ['#lists section:has(#prog-debates) h2', firstDebate], mark: () => [`${firstDebate} .tick >> nth=0`, '#tabs-debates'], phone: true },
+  { id: 's-upload', as: 'ana', go: h => h.team('sava'),
+    do: async (p, h) => { await h.tab(p, 'upload'); await p.waitForSelector('#d-tournament'); await p.setInputFiles('#up-file', FAKE_FILE);
+      await p.fill('#d-tournament', h.T.tournament); await p.selectOption('#d-round', '4'); await p.selectOption('#d-position', 'DPM'); },
+    clip: ['#upload h2', '#up-send'], mark: () => ['#up-file', '#up-lang', '#d-tournament', '#up-send'] },
+  { id: 's-speeches', as: 'ana', go: h => h.team('sava'), do: async (p, h) => { await h.tab(p, 'speeches'); await p.waitForSelector('#tour-0'); }, clip: ['#speeches h2', '#speeches .tours'], mark: h => [`#recent-${h.ids.speech}`, '#tour-0'] },
+  { id: 's-rounds', as: 'ana', go: h => h.team('sava'), do: async (p, h) => { await h.tab(p, 'speeches'); await p.click('#tour-0'); await p.waitForSelector('#back-tours'); }, clip: ['#back-tours', '#speeches .rounds'], mark: h => [`#round-${h.ids.speech}`, '#back-tours'] },
+  { id: 's-speech', as: 'ana', go: h => h.team('sava'), do: (p, h) => h.openSpeech(p), clip: ['#back-talk', '.notes-row'], mark: h => ['#note-self', `#t-edit-${h.ids.speech}`, `#t-text-${h.ids.speech}`, `#t-del-${h.ids.speech}`] },
+  { id: 's-comments', as: 'ana', go: h => h.team('sava'), do: (p, h) => h.openSpeech(p), clip: ['.read-h', '.read .para >> nth=3'], mark: h => [h.phone ? `#c-open-${h.ids.speech}-0` : `#c-add-${h.ids.speech}-0`], phone: true },
+  { id: 's-comment-dialog', as: 'ana', go: h => h.team('sava'), do: async (p, h) => { await h.openSpeech(p); await p.click(`#c-add-${h.ids.speech}-0`); await p.fill('#f-text', h.T.newComment); }, clip: dlg, mark: () => ['#save'] },
+  { id: 's-record', as: 'ana', go: h => h.team('sava'), do: async (p, h) => { await h.tab(p, 'record'); await p.waitForSelector('#record dl'); }, clip: ['#record section >> nth=0 >> h2', '#record section >> nth=0 >> dl'], mark: h => [`#dir-up-${h.ids.ana}`, `#dir-${h.ids.ana}`] },
+  { id: 's-record-profile', as: 'ana', go: h => h.team('sava'), do: async (p, h) => { await h.tab(p, 'record'); await p.click(`#dir-${h.ids.ana}`); }, clip: dlg },
+  { id: 's-no-team', as: 'nina', clip: ['#view h1', '#view .empty'] },
+
+  /* ---------- coach ---------- */
+  { id: 'k-nav', as: 'coach', go: h => h.team('sava'), clip: '#nav', mark: () => ['#team', '#new-team'], phone: true },
+  { id: 'k-create-team', as: 'coach', go: h => h.team('sava'),
+    do: async p => { await p.click('#new-team'); await p.fill('#f-name', 'Drina'); await p.fill('#f-email1', 'nina@example.com'); await p.fill('#f-email2', 'vuk@example.com'); },
+    clip: dlg, mark: () => ['#f-email1', '#f-email2', '#save'] },
+  { id: 'k-header', as: 'coach', go: h => h.team('sava'), clip: ['#view header h1', '#view header .who'], mark: () => ['#edit-team', '#delete-team'] },
+  { id: 'k-edit-team', as: 'coach', go: h => h.team('sava'), do: p => p.click('#edit-team'), clip: dlg },
+  { id: 'k-skills', as: 'coach', go: h => h.team('sava'), clip: [lastSkill, '#add-skill'], mark: h => ['#add-skill', `#e-s${h.ids.skills[4]}`, `#d-s${h.ids.skills[4]}`] },
+  { id: 'k-add-skill', as: 'coach', go: h => h.team('sava'), do: async (p, h) => { await p.click('#add-skill'); await p.fill('#f-name', h.T.newSkill); }, clip: dlg, mark: () => ['#fields fieldset'] },
+  { id: 'k-lists', as: 'coach', go: h => h.team('sava'), clip: ['#lists section:has(#add-debates) h2', '#tabs-debates'], mark: () => ['#add-debates', '#prog-debates', '#tabs-debates'], phone: true },
+  { id: 'k-add-debate', as: 'coach', go: h => h.team('sava'),
+    do: async (p, h) => { await p.click('#add-debates'); await p.fill('#f-link', 'https://www.youtube.com/watch?v=ddddddddddd'); await p.fill('#f-motion', h.T.motions[1]); await p.fill('#f-due', require('../demo/server').daysFromNow(7)); },
+    clip: dlg, mark: () => ['#f-link', '#f-due', '#fields fieldset'] },
+  { id: 'k-item', as: 'coach', go: h => h.team('sava'), clip: firstDebate, mark: () => [`${firstDebate} .tick >> nth=1`, `${firstDebate} .acts`] },
+  { id: 'k-due', as: 'coach', go: h => h.team('sava'), clip: '#due' },
+  { id: 'k-upload', as: 'coach', go: h => h.team('sava'), do: async (p, h) => { await h.tab(p, 'upload'); await p.waitForSelector('#d-tournament'); await p.setInputFiles('#up-file', FAKE_FILE); },
+    clip: ['#upload h2', '#up-lang'], mark: () => ['#up-file', '#up-user'] },
+  { id: 'k-upload-notes', as: 'coach', go: h => h.team('sava'), do: async (p, h) => { await h.tab(p, 'upload'); await p.waitForSelector('#d-tournament'); }, clip: ['#up-coach-l', '#up-send'], mark: () => ['#up-coach', '#up-send'] },
+  { id: 'k-feedback', as: 'coach', go: h => h.team('sava'), do: (p, h) => h.openSpeech(p), clip: ['.talk-head h2', '.notes-row'], mark: () => ['#note-coach'] },
+  { id: 'k-whole', as: 'coach', go: h => h.team('sava'), do: (p, h) => h.openSpeech(p), clip: '.whole', mark: h => [`#c-add-${h.ids.speech}`] },
+
+  /* ---------- admin ---------- */
+  { id: 'a-panel', as: 'admin', go: '#admin', height: { desktop: 720 }, mark: () => ['#panel', '#team'], phone: true },
+  { id: 'a-teams', as: 'admin', go: '#admin', clip: 'section:has(#add-team)', mark: () => ['#add-team', `${teamRow('Sava')} a`, `${teamRow('Sava')} button >> nth=0`, `${teamRow('Sava')} button >> nth=1`] },
+  { id: 'a-create-team', numbers: true, as: 'admin', go: '#admin',
+    do: async (p, h) => { await p.click('#add-team'); await p.fill('#f-name', 'Drina'); await p.selectOption('#f-coach', String(h.ids.coach2)); await p.fill('#f-speaker1', 'Nina Pavlović (nina@example.com)'); await p.fill('#f-speaker2', 'vuk@example.com'); },
+    clip: dlg, mark: () => ['#f-coach', '#f-speaker1', '#f-speaker2'] },
+  { id: 'a-defaults', as: 'admin', go: '#admin', clip: 'section:has(#add-default)', mark: () => ['#add-default', 'section:has(#add-default) tbody tr >> nth=1 >> button >> nth=0', 'section:has(#add-default) tbody tr >> nth=1 >> button >> nth=1'] },
+  { id: 'a-people', as: 'admin', go: '#admin', clip: ['section:has(#add-user) h2', peopleRow('Ana Petrović')], mark: () => ['#add-user', `${peopleRow('Ana Petrović')} button >> nth=0`, `${peopleRow('Ana Petrović')} button >> nth=1`, `${peopleRow('Ana Petrović')} button >> nth=2`], phone: true },
+  { id: 'a-add-person', as: 'admin', go: '#admin', do: async p => { await p.click('#add-user'); await p.fill('#f-name', 'Sara Ristić'); await p.fill('#f-email', 'sara@example.com'); }, clip: dlg, mark: () => ['#f-role', '#save'] },
+  { id: 'a-edit-person', as: 'admin', go: '#admin', do: p => p.click(`${peopleRow('Ana Petrović')} button >> nth=0`), clip: dlg, mark: () => ['#f-role'] },
+  { id: 'a-reset', as: 'admin', go: '#admin', do: p => p.click(`${peopleRow('Luka Jovanović')} button >> nth=1`), clip: dlg },
+  { id: 'a-backup', as: 'admin', go: '#admin', clip: ['section:has(#add-user) h2', '#add-user', '#test-mail'], mark: () => ['#backup', '#test-mail'] },
+  { id: 'a-team', as: 'admin', go: h => h.team('sava'), clip: [firstSkill], mark: h => [`#l${h.ids.skills[0]}-${h.ids.luka}-3`, `#n${h.ids.skills[0]}-${h.ids.luka}`] },
+  // Adds Sara for real, to show the temporary password
+  { id: 'a-temp-password', as: 'admin', go: '#admin', changes: true,
+    do: async p => { await p.click('#add-user'); await p.fill('#f-name', 'Sara Ristić'); await p.fill('#f-email', 'sara@example.com'); await p.click('#save'); await p.waitForSelector('#dlg[open] #dtext:not(:empty)'); await p.waitForTimeout(300); },
+    clip: dlg },
+];

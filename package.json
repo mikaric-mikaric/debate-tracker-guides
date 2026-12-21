@@ -1,0 +1,14 @@
+{
+  "name": "debate-tracker-guides",
+  "version": "1.0.0",
+  "private": true,
+  "description": "User guides for Debate tracker: admin, coach and speaker, in English, Serbian Latin and Serbian Cyrillic.",
+  "scripts": {
+    "demo": "node demo/run.js",
+    "shots": "node shots/take.js",
+    "build": "node build/build.js",
+    "check": "node build/check.js",
+    "all": "node shots/take.js && node build/build.js"
+  },
+  "dependencies": { "marked": "^15.0.0" }
+}

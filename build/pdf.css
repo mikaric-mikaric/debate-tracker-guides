@@ -1,0 +1,46 @@
+/* The PDF guides, in the app's look: black on white, one hot colour, square corners, wide type. FONTS/ is the app's font folder. */
+@font-face{font-family:Archivo;src:url(FONTS/archivo-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:Archivo;src:url(FONTS/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Archivo Cyrillic";src:url(FONTS/roboto-flex-cyrillic.woff2) format("woff2");font-weight:100 1000;font-stretch:25% 151%;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+:root{--ink:#0a0a0a;--soft:#474747;--faint:#dcdcdc;--hot:#ff5126}
+*{box-sizing:border-box}
+@page{size:A4;margin:16mm 0 18mm}@page:first{margin-top:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;padding:0 16mm;color:var(--ink);font:10.5pt/1.55 Archivo,"Archivo Cyrillic",sans-serif}
+h1,h2,h3{font-stretch:118%;font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0;break-after:avoid}
+:lang(sr-Cyrl) :is(h1,h2,h3){font-stretch:151%;font-weight:850}
+
+/* Title: the app's orange team header under its black bar */
+header{background:var(--hot);margin:0 -16mm;padding:0 16mm 14mm}
+header .brand{display:flex;align-items:center;gap:10px;background:var(--ink);color:#fff;margin:0 -16mm 12mm;padding:7mm 16mm;font-stretch:118%;font-weight:800;font-size:13pt}
+header .brand svg{width:30px;height:30px}
+header h1{font-size:40pt;line-height:1}
+header + p{margin-top:9mm}
+
+h2{font-size:19pt;margin:12mm 0 4mm;padding-top:4mm;border-top:3px solid var(--ink)}
+h3{font-size:12.5pt;margin:7mm 0 2.5mm}
+p,ul,ol{margin:0 0 3mm}
+ul,ol{padding-left:6mm}
+li{margin-bottom:1.2mm}
+li>p{margin-bottom:1.5mm}
+strong{font-weight:750}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* Contents, in two columns */
+h2#contents,h2#sadržaj,h2#садржај{border:0;margin-top:8mm}
+h2#contents + ul,h2#sadržaj + ul,h2#садржај + ul{columns:2;column-gap:10mm;list-style:none;padding:0;border-top:3px solid var(--ink);padding-top:3mm}
+h2#contents + ul li,h2#sadržaj + ul li,h2#садржај + ul li{break-inside:avoid;padding:1mm 0;border-bottom:1px solid var(--faint);font-weight:650}
+h2#contents + ul a,h2#sadržaj + ul a,h2#садржај + ul a{text-decoration:none}
+
+/* "Optional" notes: a hot bar on the left */
+aside{border-left:6px solid var(--hot);background:#fff4f0;padding:2.5mm 4mm;margin:0 0 4mm;break-inside:avoid}
+aside p{margin:0}
+
+/* Screenshots: a black frame, the phone version beside or under it */
+figure{margin:3mm 0 5mm;display:flex;flex-wrap:wrap;align-items:flex-start;gap:6mm;break-inside:avoid}
+figure img{display:block;max-width:100%;border:2px solid var(--ink)}
+figure .ph{display:flex;flex-direction:column;gap:1.5mm}
+figcaption{font-size:8.5pt;color:var(--soft);font-weight:650;text-transform:uppercase;letter-spacing:.04em}
+li figure{margin-top:2mm}
+
+.made{margin-top:12mm;padding-top:3mm;border-top:1px solid var(--faint);color:var(--soft);font-size:9pt}
