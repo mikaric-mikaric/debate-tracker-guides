@@ -1,10 +1,11 @@
-## Izmeni ili obriši tim
+## Izmeni, promeni ili obriši
 
-Dugmad su u gornjem desnom uglu stranice tima.
+Na stranici tima ili grupe klikni na {{Edit team}} ili {{Edit group}} da promeniš naziv ili učenike. Istim poljem dodaješ učenika: upiši njegov imejl u novi red.
 
-![Izmeni tim i Obriši tim](shot:k-header)
+![Zaglavlje tima](shot:k-header)
 
-- {{Edit team}}: promeni ime ili zameni učenika unosom drugog imejla. Zamenjeni učenik gubi pristup timu. Njegov napredak se vraća ako ga ponovo dodaš.
-- {{Delete team}}: briše tim sa veštinama, debatama, materijalima i napretkom. Govori učenika ostaju, jer pripadaju govornicima.
+Ako zameniš učenika, on gubi pristup timu. Njegov napredak se vraća ako ga ponovo dodaš.
+
+Da obrišeš tim ili grupu, klikni na {{Delete team}} ili {{Delete group}}. Sve u njoj nestaje: veštine, debate, materijali, teze, fajlovi i napredak. Govornici i učenici zadržavaju naloge i svoje govore. Ovo se ne može poništiti.
 
 ![Izmena tima](shot:k-edit-team)

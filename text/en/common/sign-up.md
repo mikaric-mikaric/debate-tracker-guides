@@ -11,3 +11,5 @@
 ![The form to create an account](shot:signup)
 
 Nobody can sign up as an admin. An admin gives that role in the control panel.
+
+> **Optional.** If the site has Google sign-in, you can click {{Continue with Google}} instead. Use the Google account with the same email address.

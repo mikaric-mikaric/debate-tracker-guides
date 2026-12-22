@@ -1,25 +1,36 @@
 # Debate tracker: Speaker guide
 
-Debate tracker keeps your debate training in one place: your skills, the debates and materials your coach gives you, your speeches with their transcripts, and your competition record.
+Debate tracker keeps your training in one place: skills and their levels, debates to watch, learning materials, motions to practise, reference files from your coach, your speeches with their transcripts, your calendar and a timer for practice rounds.
 
-Each team has one coach and two speakers. Your partner sees your progress and your speeches, and you see theirs. The steps below say "click"; on a phone, tap.
+You are in one of two kinds of group:
+
+- A **team** has one coach and from 1 to 5 speakers, with skills. In a team of two, you see "You" and "Partner".
+- A **group** is a class: one coach and from 5 to 30 students. Each student sees only their own progress. See [your group](#your-group).
+
+The steps below say "click"; on a phone, tap.
 
 ## Contents
 
 - [Create an account](#create-an-account)
+- [Confirm your email](#confirm-your-email)
 - [Sign in](#sign-in)
-- [First sign-in with a temporary password](#first-sign-in-with-a-temporary-password)
+- [Choose your password](#choose-your-password)
+- [Find your way around](#find-your-way-around)
 - [Join a team](#join-a-team)
 - [Your team page](#your-team-page)
-- [Rate your skills](#rate-your-skills)
-- [Debates and materials](#debates-and-materials)
 - [Upload a speech](#upload-a-speech)
-- [Read your speeches](#read-your-speeches)
-- [Comment on a speech](#comment-on-a-speech)
-- [Your competition record](#your-competition-record)
+- [Your speeches](#your-speeches)
+- [Feedback and comments](#feedback-and-comments)
+- [Share a speech](#share-a-speech)
+- [Debates and materials](#debates-and-materials)
+- [Rate your skills](#rate-your-skills)
+- [Practise motions](#practise-motions)
+- [Speech timer](#speech-timer)
+- [Reference files](#reference-files)
 - [Calendar](#calendar)
-- [Email reminders](#email-reminders)
-- [Your account](#your-account)
+- [Your group](#your-group)
+- [Competition records](#competition-records)
+- [Your profile](#your-profile)
 - [Forgot your password](#forgot-your-password)
 
 ## Create an account
@@ -36,26 +47,31 @@ Each team has one coach and two speakers. Your partner sees your progress and yo
 
 Nobody can sign up as an admin. An admin gives that role in the control panel.
 
-### Confirm your email
+> **Optional.** If the site has Google sign-in, you can click **Continue with Google** instead. Use the Google account with the same email address.
+
+## Confirm your email
 
 > **Optional.** Only on sites that send email.
 
-After you sign up, the site sends you an email with a link. Open it to confirm that the address is yours. Until then a bar at the top of the page reminds you. If the email did not arrive, check your spam folder, then click **Send the link again**.
+After you sign up, we send a link to your email address. Open it to confirm the address. Until then the page asks you to confirm it.
 
-![The reminder to confirm your email](../images/en/confirm-notice.png)
+![Waiting for the link](../images/en/confirm-notice.png)
+
+No link? Click **Send the link again**. Check your spam folder too.
 
 ## Sign in
 
-1. Open the address of your Debate tracker site.
-2. Enter your **Email** (1) and **Password** (2), then click **Sign in** (3).
+Enter your **Email** and **Password**, then click **Sign in**.
 
 ![The sign-in page](../images/en/login.png)
 
 <img src="../images/en/login.phone.png" alt="The sign-in page (on a phone)" width="260">
 
-If your site shows **Continue with Google** (4), you can sign in with your Google account instead. The first time, you choose whether you are a speaker or a coach.
+If you forgot your password, click **Forgot password?**.
 
-> **Optional.** **Continue with Google** shows only if the site has Google sign-in turned on.
+![Other ways to sign in](../images/en/login-links.png)
+
+> **Optional.** **Continue with Google** signs you in with your Google account, if your account is connected to it. See [your profile](#your-profile).
 
 ### Language and theme
 
@@ -63,43 +79,147 @@ The buttons at the top right of every page switch the language and the colours. 
 
 ![Language and theme buttons](../images/en/login-tools.png)
 
-## First sign-in with a temporary password
+## Choose your password
 
-If an admin made your account, they give you a temporary password. Sign in with it, and the site asks you to choose your own:
+When an admin adds you, you get a temporary password. It is shown to the admin only once, so ask for it. The first time you sign in, the page asks you to choose your own.
 
-1. Enter the **Temporary password** (1).
-2. Enter a **New password** of at least 10 characters (2), and enter it again (3).
-3. Click **Save password** (4).
+![Choosing a password](../images/en/first-password.png)
 
-![Choosing your own password](../images/en/first-password.png)
+1. Enter the **Temporary password**.
+2. Enter a **New password** of at least 10 characters, and repeat it.
+3. Click **Save password**.
+
+You are signed in with the new password from now on.
+
+## Find your way around
+
+The black bar at the top of every page holds the main buttons. On a phone, they sit in two or three rows.
+
+- **Language and theme**: the letter buttons and the moon or sun button.
+- **Team list**: opens another of your teams or groups. It shows only if you have more than one.
+- **Your name**: opens [your profile](#your-profile).
+- **Create team or group**: for coaches.
+- **Control panel**: for admins.
+- **Sign out**: signs you out on this device.
+
+![The bar for a speaker](../images/en/nav.png)
+
+<img src="../images/en/nav.phone.png" alt="The bar for a speaker (on a phone)" width="260">
+
+![The bar for a coach](../images/en/nav-coach.png)
+
+<img src="../images/en/nav-coach.phone.png" alt="The bar for a coach (on a phone)" width="260">
+
+![The bar for an admin](../images/en/nav-admin.png)
+
+<img src="../images/en/nav-admin.phone.png" alt="The bar for an admin (on a phone)" width="260">
 
 ## Join a team
 
 You cannot join a team yourself: your coach adds you. Until then the site shows **No team yet**.
 
-1. Create an account as a **Speaker**, as described above.
+1. Create an account as a **Speaker**, as described in [Create an account](#create-an-account).
 2. Give your coach the email you signed up with.
-3. Wait. Your team shows up on its own once your coach adds you.
+3. Wait. Your team or group shows up on its own once your coach adds you.
 
 ![Before a coach adds you](../images/en/s-no-team.png)
 
-If you are in more than one team, choose the team in the list at the top of the page. Your progress is kept separately in each team.
+If you are in more than one team or group, choose it in the list at the top of the page. Your progress is kept separately in each one.
 
 ## Your team page
 
-Your team page has five tabs:
+Open your team from the list at the top of the page. Its tabs are below the coach and speakers.
 
+![The tabs of a team](../images/en/s-team.png)
+
+<img src="../images/en/s-team.phone.png" alt="The tabs of a team (on a phone)" width="260">
+
+- **Upload speech**: send a recording to be turned into text. This tab opens first.
 - **Training**: your skills, debates to watch and learning materials.
 - **Speeches**: the transcripts of your and your partner's speeches.
-- **Upload speech**: send a recording to be turned into text.
-- **Competition record**: your results from Debate Directory.
+- **Competition record**: your results from Debate Directory. Optional: shown only if the site looks up records.
 - **Calendar**: tournaments, practice speeches, due dates and level changes by day.
+- **Motions**: motions to practise with.
+- **Timer**: a timer for practice rounds.
+- **References**: files from your coach.
 
-![The five tabs](../images/en/s-team.png)
+On a phone the tabs scroll sideways. The same tabs are in a group, with only your own progress.
 
-<img src="../images/en/s-team.phone.png" alt="The five tabs (on a phone)" width="260">
+## Upload a speech
 
-> **Optional.** **Competition record** shows only if the site looks up records on Debate Directory.
+Open the **Upload speech** tab. Send a recording of one speech: audio or video up to 200 MB. Use an audio file if the video is larger.
+
+1. Click the file box and pick the recording.
+2. Fill in the details. All of them are optional, and you can change them later: the tournament and its date, the round, your position, the result, your speaker points, the motion, and the language you spoke.
+3. Write your **Self-study notes** if you want. Only you and your team see them.
+4. Click **Upload**.
+
+![Uploading a speech](../images/en/s-upload.png)
+
+The transcript is usually ready within a few minutes. The recording is then deleted from the server; the transcript stays. Your team can read the transcript and leave feedback.
+
+## Your speeches
+
+The **Speeches** tab lists your speeches, newest first, then by tournament. Click a tournament to see its rounds, and a round to open a speech.
+
+![Speeches by tournament](../images/en/s-speeches.png)
+
+![The rounds of a tournament](../images/en/s-rounds.png)
+
+An open speech shows the transcript. Use **Edit notes** to change your self-study notes, **Edit details** for the tournament details, and **Edit transcript** to correct the text. Only you can delete a speech, with **Delete**. Your coach can change the notes and transcript too.
+
+![A speech](../images/en/s-speech.png)
+
+A speech belongs to you, not to the team. If you move to another team, your new partner and coach see your earlier speeches, and the old ones no longer show.
+
+## Feedback and comments
+
+Your coach can leave feedback on the whole speech and on single paragraphs. You see it under the speech, with the paragraph it is about.
+
+![Comments on a speech](../images/en/s-comments.png)
+
+<img src="../images/en/s-comments.phone.png" alt="Comments on a speech (on a phone)" width="260">
+
+You can also comment on a paragraph yourself. Click **Add comment** next to it, type your comment and click **Save**.
+
+![Adding a comment](../images/en/s-comment-dialog.png)
+
+You can edit or delete your own comments. Your coach can too.
+
+## Share a speech
+
+> **Optional.** Use this to show a speech to people outside the team, such as a friend or a judge.
+
+Only you (or an admin) can share a speech. Open it and click **Share**. Then choose **Who can read it**:
+
+- **Only the team**: nobody outside the team sees it. This is the default.
+- **Anyone with the link**: people without an account can open it.
+- Only people signed in to the site, with the link.
+
+![Sharing a speech](../images/en/s-share.png)
+
+A shared speech shows its details and the transcript. It never shows your self-study notes or the team's comments.
+
+With **Comments from visitors** on, people who read the speech can comment too. Guests type a name; people who are signed in use their own name. You can delete any of these comments.
+
+**New link** stops the old link and makes a new one. Send the new one to the people who should still read the speech.
+
+## Debates and materials
+
+The **Training** tab lists the debates to watch and the learning materials your coach gives you, in two lists.
+
+![Debates to watch](../images/en/s-tick.png)
+
+<img src="../images/en/s-tick.phone.png" alt="Debates to watch (on a phone)" width="260">
+
+- Tick a debate or material when you have done it. Your tick is only yours; your partner's is separate.
+- A due date shows under the item. Late items are marked.
+- The bars at the top show how many you have finished.
+- Open an item to see its details and the other speaker's progress.
+
+![Due dates](../images/en/s-due.png)
+
+Your coach sets the due dates. The calendar and the email reminders also show them.
 
 ## Rate your skills
 
@@ -113,99 +233,57 @@ Your coach chooses the skills. You set your own level in each, from 1 to 10.
 
 <img src="../images/en/s-skills.phone.png" alt="Setting a level and adding a note (on a phone)" width="260">
 
-You see your partner's levels and notes too, but only you can change yours.
+You see your partner's levels and notes too, but only you can change yours. Each change of level is shown on your calendar.
 
-## Debates and materials
+## Practise motions
 
-Under the skills are two lists from your coach: **Debates to watch** and **Learning materials**.
+The **Motions** tab has motions your coach or your team wants you to practise. Everyone in the team sees the same list, and each motion has an info slide if it needs one.
 
-### What is due
+![The list of motions](../images/en/s-motions.png)
 
-**Due next** shows what you still have to finish, the soonest first. Anything late is marked in orange.
+- Search the list, or filter by category, level and format.
+- Click **Random motion** to get one motion at random. It is shown large, with its info slide.
+- Click **Prepare** on any motion to prepare it with the timer's preparation countdown.
+- When you have practised a motion, tick it. Your coach sees how many of you have practised it.
 
-![What is due next](../images/en/s-due.png)
+![A random motion](../images/en/s-motion-random.png)
 
-### Tick what you finished
+In a group, you see only your own marks.
 
-1. Watch the debate with **Watch on YouTube**, or open the material.
-2. Tick the box next to your name. The date is saved.
-3. If you ticked by mistake, click **Undo** in the message at the bottom, or untick the box.
+## Speech timer
 
-The buttons above the list show **All**, only what is left for one of you, or what you both finished (**Both done**). When you and your partner both tick an item, it gets crossed out.
+Each team and group has a **Timer** tab for practice rounds. Choose a format, and the timer goes through its speeches in order.
 
-![Ticking a debate and filtering the list](../images/en/s-tick.png)
+![The timer](../images/en/s-timer.png)
 
-<img src="../images/en/s-tick.phone.png" alt="Ticking a debate and filtering the list (on a phone)" width="260">
+| Format | Speeches |
+|---|---|
+| British Parliamentary | PM, LO, DPM, DLO, MG, MO, GW, OW, 7 minutes each |
+| World Schools | Three speakers for each side, 8 minutes each; then the reply speeches, 4 minutes |
+| Asian Parliamentary | PM, LO, DPM, DLO, GW, OW, 7 minutes each; then the replies, 4 minutes |
+| Lincoln-Douglas | AC 6, CX 3, NC 7, CX 3, 1AR 4, NR 6, 2AR 3 minutes, with 4 minutes of prep for each side |
+| Public Forum | Constructives 4, crossfire 3, rebuttals 4, crossfire 3, summaries 3, grand crossfire 3, final focus 2 minutes, with 3 minutes of prep for each team |
+| Custom | One speech of 1 to 60 minutes |
 
-## Upload a speech
+- **Count up** shows the time spoken. **Count down** shows the time left, and then the time over. Your choice is remembered on this device.
+- Formats with points of information show when they are allowed, and when the time is protected.
+- The bells ring when protected time starts and ends, at the end of the speech, and when the grace period is over. **Mute bells** turns them off on this device.
+- Prep time has its own **Start** for each side.
+- Keys: Space starts and pauses, N goes to the next speech, P to the previous one.
 
-> **Optional.** Only if the site has speech transcription. Otherwise the form is greyed out.
+The timer keeps time from the computer's clock, so it stays right in the background. Nothing is saved on the server.
 
-Record your speech, then send the recording. The site turns it into text and then deletes the recording.
+## Reference files
 
-1. Open the **Upload speech** tab.
-2. Click the file button and choose the recording. Use one speech per file, audio or video, up to 200 MB.
-3. In **Language spoken**, choose the language, or leave **Detect automatically**.
-4. Fill in the **Details of the speech**: **Tournament**, **Round**, **Position** and so on. All are optional, and you can add them later.
-5. Click **Upload**.
+The **References** tab has files from your coach: PDF, Markdown or text files, such as a judging guide or a feedback template. Each file has a title and sometimes a note.
 
-![The upload form](../images/en/s-upload.png)
+![The references](../images/en/s-refs.png)
 
-The transcript is usually ready within a few minutes. You can keep working meanwhile: the **Speeches** tab shows the progress.
+Click **Read** to read a Markdown or text file on the page, or **Download** to save it. A PDF opens in the browser.
 
-## Read your speeches
+![Reading a file](../images/en/s-ref-read.png)
 
-1. Open the **Speeches** tab.
-2. Click one of **Your newest speeches**, or click a tournament to see all its rounds.
-
-![The speeches tab](../images/en/s-speeches.png)
-
-A tournament lists its rounds in order, with both speakers' speeches. Click a round to open it, or **All tournaments** to go back.
-
-![The rounds of a tournament](../images/en/s-rounds.png)
-
-### One speech
-
-At the top are the details, the length and your words per minute. Below them:
-
-- **Self-study notes**: your own notes. Click **Write notes** or **Edit notes**.
-- **Coach feedback**: written by your coach.
-- **Edit details**: change the tournament, round, result or motion.
-- **Edit transcript**: correct mistakes in the text.
-- **Copy**: copy the whole transcript.
-- **Delete**: deletes the speech, its transcript and all feedback. This cannot be undone.
-
-![Notes and buttons of a speech](../images/en/s-speech.png)
-
-## Comment on a speech
-
-Under the notes is the **Transcript**, split into paragraphs. You, your partner and your coach can comment on each paragraph.
-
-1. Click **Comment** next to the paragraph. On a phone, the button is under the paragraph, and **1 comment** opens the comments that are already there.
-2. Write the comment and click **Add comment**.
-
-![Comments next to the transcript, on a computer and on a phone](../images/en/s-comments.png)
-
-<img src="../images/en/s-comments.phone.png" alt="Comments next to the transcript, on a computer and on a phone (on a phone)" width="260">
-
-![Writing a comment](../images/en/s-comment-dialog.png)
-
-To comment on the whole speech, click **Add feedback** at the bottom, under **Feedback on the whole speech**. You can edit or delete your own comments.
-
-## Your competition record
-
-> **Optional.** Only if the site looks up records on Debate Directory.
-
-The **Competition record** tab shows your results from Debate Directory: your average speaker points, rating, and charts over time. The site finds you by your account name.
-
-- **Update record**: gets your newest results.
-- **Wrong person?**: use it if the record belongs to someone with the same name, or if tournaments spell your name differently.
-
-![Your record](../images/en/s-record.png)
-
-After **Wrong person?**, enter your name as it appears on tabs, or paste the link to your Debate Directory profile, then click **Look up**. **Show no record** hides the record.
-
-![Finding the right profile](../images/en/s-record-profile.png)
+Your coach chooses when each file appears to you. A file might show from a date, or only after you have finished a debate or material. Files that are not yet released to you are not shown.
 
 ## Calendar
 
@@ -220,7 +298,7 @@ The **Calendar** tab shows two months at once. Each day has small marks for what
 5. **Both speakers** or one name: show both speakers' events, or one speaker's.
 6. The legend explains the marks. Clear a box to hide that kind of event. **Hide legend** folds the list away.
 
-The calendar fills itself from what is already in the app: tournaments from your recorded speeches and from Debate Directory, practice speeches (speeches with no tournament), due dates, ticked items, and each time a skill level went up or down.
+The calendar fills itself from what is already in the app: tournaments from your recorded speeches and from Debate Directory, practice speeches, due dates, ticked items, and each change of skill level.
 
 ### Add a tournament you plan to go to
 
@@ -235,39 +313,81 @@ To change or remove it, click its day, then **Edit** or **Delete**. Your coach c
 
 ![A planned tournament on its day](../images/en/s-plan-day.png)
 
-## Email reminders
+> **Optional.** Your calendar can also be added to Google Calendar. See [your profile](#your-profile).
+
+## Your group
+
+A group is a class with one coach and from 5 to 30 students. It has no skills.
+
+- You get the same debates, materials, motions and reference files as everyone in the group.
+- You see only yourself: your own ticks, progress, practised motions and planned tournaments. You see how many students there are, but not their names.
+- Students do not see each other's speeches.
+
+![A group, as a student sees it](../images/en/s-group.png)
+
+## Competition records
+
+> **Optional.** Only if the site looks up records on Debate Directory.
+
+The **Competition record** tab shows each speaker's results from Debate Directory side by side: speaker points, rating and charts over time. Names are matched automatically. If a record belongs to someone else, click **Wrong person?** on your own page.
+
+![Your record](../images/en/s-record.png)
+
+## Your profile
+
+Click your name at the top of the page to open your profile. It has these parts.
+
+![Your profile](../images/en/profile.png)
+
+### Name and password
+
+Change your name with **Save name**. To change your password, click **Change password**, enter your **Current password** and the new one twice. Changing it signs you out on your other devices.
+
+![Changing the password](../images/en/change-password.png)
+
+### Google account
+
+> **Optional.** Only if the site has Google sign-in.
+
+Click **Connect Google** to sign in with Google too. Only the Google account with the same email address as yours can be connected. To disconnect it, you need a password first.
+
+### Email reminders
 
 > **Optional.** Only on sites that send email.
 
-The site can email you the day before a debate or material is due. Click **Email reminders** at the top, choose **Yes** or **No**, and click **Save**.
+With **Email reminders** on, you get an email the day before something is due. **Turn off** stops them.
 
-![Turning reminders on or off](../images/en/reminders.png)
+![Email reminders](../images/en/profile-reminders.png)
 
-## Your account
+### Google Calendar
 
-The black bar at the top of every page holds your account. On a phone, the same buttons sit in two or three rows.
+> **Optional.** Speakers and coaches only.
 
-![The bar at the top](../images/en/nav.png)
+Click **Connect Google Calendar** to make a private link. Then click **Add to Google Calendar**, and Google Calendar reads the link by itself, usually every few hours. Other calendar apps can use the same link. Anyone with the link can see the events, so keep it private. **Turn off the calendar link** stops it.
 
-<img src="../images/en/nav.phone.png" alt="The bar at the top (on a phone)" width="260">
+![The Google Calendar part](../images/en/profile-calendar.png)
 
-- **Language and theme**: the letter buttons and the moon or sun button, as on the sign-in page.
-- **Team list**: opens another of your teams.
-- **Change password**: enter the **Current password**, then the new one twice. You stay signed in here, and your other devices are signed out.
-- **Sign out**: signs you out on this device.
+For a speaker, the calendar lists the due dates you have not ticked off and your planned tournaments. For a coach, it lists the due dates that not both speakers have ticked off, and both speakers' planned tournaments.
 
-![Changing your password](../images/en/change-password.png)
+### Shared materials
+
+Coaches and admins find the link to their page of shared materials here. See [sharing](#share-materials).
 
 ## Forgot your password
 
-> **Optional.** Only on sites that send email. Otherwise, ask an admin to reset your password.
+> **Optional.** Only on sites that send email. Otherwise ask an admin to reset it.
 
 1. On the sign-in page, click **Forgot password?**.
-2. Enter your email and click **Send link**.
-3. Open the link in the email and choose a new password.
+
+   ![The link to reset a password](../images/en/login-links.png)
+
+2. Enter the email you sign in with and click **Send link**.
+3. Open the link in the email and choose a **New password**.
 
 ![Asking for a new password](../images/en/forgot.png)
 
+If you do not get the email, check your spam folder. The page says the same thing whether or not the address has an account, so nobody can use it to find out who has one.
+
 ---
 
-*Written for Debate tracker 1.17.2. The pictures show made-up people and teams.*
+*Written for Debate tracker 1.28.0. The pictures show made-up people and teams.*

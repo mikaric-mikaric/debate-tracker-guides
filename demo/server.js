@@ -5,7 +5,7 @@ const fs = require('node:fs'), os = require('node:os'), path = require('node:pat
 const { spawn } = require('node:child_process');
 const { DatabaseSync } = require('node:sqlite');
 const { fakePython, fakeMail, fakeDirectory } = require('./fakes');
-const { NEW_PERSON, PEOPLE, PASSWORD, TEAMS, TEXT } = require('./data');
+const { NEW_PERSON, PEOPLE, PASSWORD, TEAMS, TEXT, MOTION_CODES, REF_WHEN } = require('./data');
 
 const APP = path.resolve(process.env.APP_DIR || path.join(__dirname, '..', '..', 'debate-tracker'));
 if (!fs.existsSync(path.join(APP, 'server.js'))) throw new Error(`The app was not found in ${APP}. Set APP_DIR to the folder of the debate-tracker repository.`);
@@ -114,10 +114,37 @@ async function seed(base, dir, lang) {
   // A tournament both speakers plan to go to
   await as.ana('POST', `/teams/${sava}/plans`, { name: T.planned, start: daysFromNow(5), end: daysFromNow(6), partner: true });
 
+  // A group: a class of students, made by the coach Ivana. Students see only themselves.
+  const group = (await as.coach2('POST', '/teams', { kind: 'group', name: TEAMS.group, emails: ['mila', 'stefan', 'vuk', 'jovan', 'sara'].map(k => PEOPLE[k].email) })).id;
+  const bank = T.bank, now = Date.now();
+  // Motions to practise. Marko adds them to Sava; Ivana adds her own to the group.
+  for (const [i, text] of bank.motions.entries()) await as.coach('POST', '/motions', { text, ...MOTION_CODES[i], info: bank.info[i], source: '', teams: [sava] });
+  for (const [i, text] of bank.groupMotions.entries()) await as.coach2('POST', '/motions', { text, ...MOTION_CODES[i], info: '', source: '', teams: [group] });
+  const motionsOf = async (who, team, texts) => { const list = (await as[who]('GET', `/teams/${team}/motions`)).motions; return texts.map(t => list.find(m => m.text === t).id); };
+  const sm = await motionsOf('coach', sava, bank.motions), gm = await motionsOf('coach2', group, bank.groupMotions);
+  await as.ana('PUT', `/motions/${sm[0]}/practised/${id.ana}`, { date: daysFromNow(-2) });
+  await as.ana('PUT', `/motions/${sm[2]}/practised/${id.ana}`, { date: daysFromNow(-6) });
+  await as.luka('PUT', `/motions/${sm[0]}/practised/${id.luka}`, { date: daysFromNow(-1) });
+  // Group debates and materials, and the students' ticks
+  await as.coach2('POST', '/items', { kind: 'debate', ...T.debates[1], due: daysFromNow(4), teams: [group] });
+  await as.coach2('POST', '/items', { kind: 'material', ...T.materials[0], due: '', teams: [group] });
+  const gt = await as.coach2('GET', '/teams/' + group);
+  for (const who of ['vuk', 'jovan', 'sara']) await as[who]('PUT', `/items/${gt.debates[0].id}/done/${id[who]}`, { date: daysFromNow(-1) });
+  await as.vuk('PUT', `/motions/${gm[1]}/practised/${id.vuk}`, { date: daysFromNow(-1) });
+  await as.jovan('PUT', `/motions/${gm[0]}/practised/${id.jovan}`, { date: daysFromNow(-3) });
+  // Reference files, from the coach Marko: each file is sent first, then added with its title and when pupils see it
+  for (const [i, r] of bank.refs.entries()) {
+    const f = await as.coach('POST', `/ref-files?name=${['judging', 'feedback', 'voting'][i]}.md`, null, r.body);
+    const when = REF_WHEN[i];
+    await as.coach('POST', '/references', { file: f.id, teams: [sava], title: r.title, note: r.note, share: i === 0 ? 'public' : '',
+      at: when === 'later' ? now + 3 * 864e5 : null, item: when === 'item' ? deb[0].id : null });
+  }
+  await as.ana('POST', '/me/calendar');
+
   // Wait for the Debate Directory lookup
   for (let i = 0; i < 100; i++) { const r = (await as.coach('GET', '/teams/' + sava)).records; if (r && Object.values(r).every(x => x.status !== 'pending')) break; await wait(200); }
   db.close();
-  return { ...id, sava, morava, speech: main, temp, skills: team.skills.map(s => s.id), debates: deb.map(d => d.id), materials: mat.map(d => d.id) };
+  return { ...id, sava, morava, group, speech: main, temp, skills: team.skills.map(s => s.id), debates: deb.map(d => d.id), materials: mat.map(d => d.id) };
 }
 
 module.exports = { start, APP, NEW_PERSON, PEOPLE, PASSWORD, TEAMS, textsFor, daysFromNow, iso };

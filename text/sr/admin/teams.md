@@ -1,20 +1,14 @@
-## Timovi
+## Timovi i grupe
+
+Kontrolna tabla prikazuje svaki tim i grupu. Klikni na {{Create team or group}} da dodaš jedan.
 
 ![Spisak timova](shot:a-teams)
 
-### Napravi tim
-
-1. Klikni na {{Create team}}. Dugme radi kada postoje bar jedan trener i dva govornika.
-2. Upiši {{Team name}} i izaberi {{Coach}}.
-3. Za svakog govornika upiši imejl ili počni da kucaš ime i izaberi ga sa spiska.
+1. Izaberi {{Kind}}: tim (od 1 do 5 govornika, sa veštinama) ili grupu (od 5 do 30 učenika, bez veština).
+2. Upiši naziv i izaberi {{Coach}}.
+3. Upiši imejlove govornika, jedan po redu, ili ih pronađi po imenu.
 4. Klikni na {{Save}}.
 
 ![Pravljenje tima](shot:a-create-team)
 
-Trener tima može biti bilo koji trener ili administrator. Govornik može biti u više timova.
-
-### Izmeni, otvori ili obriši tim
-
-- {{Edit}}: promeni ime, trenera ili govornika.
-- Ime tima otvara stranicu tima.
-- {{Delete}}: briše tim sa veštinama, debatama, materijalima i napretkom. Osobe i njihovi govori ostaju.
+Naziv, trenera i učenike možeš kasnije da menjaš sa {{Edit}}, a da obrišeš sa {{Delete}}. Brisanje briše veštine, debate, materijale, teze, fajlove i napredak. Govornici i učenici zadržavaju naloge i govore.

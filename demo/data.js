@@ -14,11 +14,25 @@ const PEOPLE = {
   nina: { name: 'Nina Pavlović', email: 'nina@example.com', role: 'speaker' },
   vuk: { name: 'Vuk Savić', email: 'vuk@example.com', role: 'speaker' },
   tara: { name: 'Tara Milić', email: 'tara@example.com', role: 'speaker' }, // has not confirmed the email address yet
+  jovan: { name: 'Jovan Marić', email: 'jovan@example.com', role: 'speaker' }, // students of the group
+  sara: { name: 'Sara Radović', email: 'sara@example.com', role: 'speaker' },
 };
 // Added by the admin in the control panel, so the account still has its temporary password
 const NEW_PERSON = { name: 'Petar Lazić', email: 'petar@example.com', role: 'speaker' };
 const PASSWORD = 'demo-password-1';
-const TEAMS = { sava: 'Sava', morava: 'Morava' };
+const TEAMS = { sava: 'Sava', morava: 'Morava', group: 'Debate club' };
+
+// Codes the app reads, so they are kept out of the texts (which are changed to Cyrillic)
+const MOTION_CODES = [
+  { category: 'politics', level: 'open', format: 'any' },
+  { category: 'social', level: 'intermediate', format: 'BP' },
+  { category: 'economics', level: 'novice', format: 'any' },
+  { category: 'education', level: 'open', format: 'WSDC' },
+  { category: 'environment', level: 'novice', format: 'any' },
+  { category: 'ethics', level: 'open', format: 'BP' },
+];
+// When each reference file appears: now, later (3 days ahead), or once a pupil finishes the first debate of the group
+const REF_WHEN = ['now', 'later', 'item'];
 
 const TEXT = {
   en: {
@@ -52,6 +66,17 @@ const TEXT = {
     ],
     general: 'Strong opening speech. Time your second argument: it ran long.',
     newComment: 'Name the jury service example in the first minute, it sets up your frame.',
+
+    bank: {
+      motions: ['This House would abolish the electoral college', 'This House believes that social media should be regulated like broadcast media', 'This House would pay every citizen a basic income', 'This House regrets the commercialisation of education', 'This House would ban zoos', 'This House would legalise assisted dying'],
+      info: ['The electoral college chooses the president, and most states give all their votes to the winner of the state.', '', '', '', '', 'Consider safeguards, not only the right to choose.'],
+      groupMotions: ['This House would ban homework for primary school pupils', 'This House would require school uniforms', 'This House would lower the voting age to 16'],
+      refs: [
+        { title: 'Judging criteria in plain English', note: 'Read this before the next tournament.', body: '# What judges look for\n\n1. Clash: did the argument answer the other side?\n2. Weighing: why does your side win the important parts?\n3. Style: speak clearly, and sign-post every point.' },
+        { title: 'Feedback template', note: 'Fill it in for every speech you give.', body: '# Feedback\n\n- What worked:\n- What to change next time:\n- One drill for this week:' },
+        { title: 'Case study: voting', note: 'Read it after you have watched the debate.', body: '# Voting as a duty\n\nWhat does compulsory voting change for the government, and for the opposition?' },
+      ],
+    },
   },
   sr: {
     skills: ['Izgradnja slučaja', 'Pobijanje', 'Vaganje', 'Informativna pitanja', 'Nastup'],
@@ -84,7 +109,17 @@ const TEXT = {
     ],
     general: 'Snažan uvodni govor. Pazi na vreme kod drugog argumenta: trajao je predugo.',
     newComment: 'Pomeni primer porote već u prvom minutu, on postavlja tvoj okvir.',
+    bank: {
+      motions: ['Ovaj dom bi ukinuo izborni kolegijum', 'Ovaj dom smatra da društvene mreže treba regulisati kao javne medije', 'Ovaj dom bi svakom građaninu isplaćivao osnovni dohodak', 'Ovaj dom žali zbog komercijalizacije obrazovanja', 'Ovaj dom bi zabranio zoo-vrtove', 'Ovaj dom bi legalizovao pomoć pri smrti'],
+      info: ['Izborni kolegijum bira predsednika, a većina država daje sve svoje glasove pobedniku u toj državi.', '', '', '', '', 'Razmotri zaštitne mere, a ne samo pravo na izbor.'],
+      groupMotions: ['Ovaj dom bi zabranio domaći zadatak za učenike osnovne škole', 'Ovaj dom bi uveo školske uniforme', 'Ovaj dom bi snizio izborni uzrast na 16 godina'],
+      refs: [
+        { title: 'Kriterijumi sudija jednostavnim jezikom', note: 'Pročitaj ovo pre sledećeg turnira.', body: '# Šta sudije gledaju\n\n1. Odgovor: da li je argument odgovorio na suprotnu stranu?\n2. Vaganje: zašto tvoja strana pobeđuje u važnim delovima?\n3. Stil: govori jasno i najavljuj svaku tačku.' },
+        { title: 'Obrazac za povratnu informaciju', note: 'Popuni ga za svaki govor koji održiš.', body: '# Povratna informacija\n\n- Šta je funkcionisalo:\n- Šta da promeniš sledeći put:\n- Jedna vežba za ovu nedelju:' },
+        { title: 'Studija slučaja: glasanje', note: 'Pročitaj nakon što pogledaš debatu.', body: '# Glasanje kao dužnost\n\nŠta obavezno glasanje menja za vladu, a šta za opoziciju?' },
+      ],
+    },
   },
 };
 
-module.exports = { NEW_PERSON, PEOPLE, PASSWORD, TEAMS, TEXT };
+module.exports = { NEW_PERSON, PEOPLE, PASSWORD, TEAMS, TEXT, MOTION_CODES, REF_WHEN };

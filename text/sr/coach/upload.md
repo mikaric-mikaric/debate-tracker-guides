@@ -1,17 +1,11 @@
-## Dodaj govor za učenika
+## Pošalji govor za učenika
 
-> **Opciono.** Samo ako sajt pretvara govor u tekst.
+Otvori karticu {{Upload speech}} i izaberi učenika u {{Speaker}}. Koraci su isti kao za govornika: izaberi snimak, popuni podatke i klikni na {{Upload}}.
 
-1. Otvori karticu {{Upload speech}}.
-2. Izaberi snimak.
-3. U polju {{Speaker}} izaberi čiji je govor.
-4. Popuni podatke ako ih znaš.
+![Slanje za učenika](shot:k-upload)
 
-![Izbor snimka i govornika](shot:k-upload)
+Ako želiš, upiši svoje beleške u {{Coach feedback}}. Učenik ih vidi ispod govora.
 
-5. Odmah možeš da napišeš {{Coach feedback}}.
-6. Klikni na {{Upload}}.
+![Komentar trenera pri slanju](shot:k-upload-notes)
 
-![Komentar trenera i dugme za slanje](shot:k-upload-notes)
-
-Govor pripada govorniku, a ne timu. Ako govornik pređe u drugi tim, vidi ga njegov novi trener, a ti više ne.
+Snimci se obrađuju na ovom serveru i zatim brišu. Transkripti ostaju.

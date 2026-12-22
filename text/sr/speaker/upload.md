@@ -1,15 +1,12 @@
-## Dodaj govor
+## Pošalji govor
 
-> **Opciono.** Samo ako sajt pretvara govor u tekst. Inače je obrazac zasivljen.
+Otvori karticu {{Upload speech}}. Pošalji snimak jednog govora: audio ili video do 200 MB. Ako je video veći, koristi audio fajl.
 
-Snimi svoj govor, pa pošalji snimak. Sajt ga pretvara u tekst, a zatim briše snimak.
+1. Klikni na polje za fajl i izaberi snimak.
+2. Popuni podatke. Sva polja su opciona i možeš ih menjati kasnije: turnir i njegov datum, runda, tvoja pozicija, rezultat, poeni, teza i jezik na kom si govorio.
+3. Napiši {{Self-study notes}} ako želiš. Vide ih samo ti i tvoj tim.
+4. Klikni na {{Upload}}.
 
-1. Otvori karticu {{Upload speech}}.
-2. Klikni na dugme za fajl i izaberi snimak. Jedan govor po fajlu, audio ili video, do 200 MB.
-3. U polju {{Language spoken}} izaberi jezik ili ostavi {{Detect automatically}}.
-4. Popuni {{Details of the speech}}: {{Tournament}}, {{Round}}, {{Position}} i ostalo. Sve je opciono i može da se doda kasnije.
-5. Klikni na {{Upload}}.
+![Slanje govora](shot:s-upload)
 
-![Obrazac za slanje govora](shot:s-upload)
-
-Transkript je obično gotov za nekoliko minuta. U međuvremenu možeš da radiš dalje: kartica {{Speeches}} prikazuje dokle se stiglo.
+Transkript je obično gotov za nekoliko minuta. Snimak se zatim briše sa servera; transkript ostaje. Tvoj tim može da ga čita i ostavlja komentare.

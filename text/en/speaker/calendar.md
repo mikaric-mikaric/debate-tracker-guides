@@ -11,7 +11,7 @@ The {{Calendar}} tab shows two months at once. Each day has small marks for what
 5. {{Both speakers}} or one name: show both speakers' events, or one speaker's.
 6. The legend explains the marks. Clear a box to hide that kind of event. {{Hide legend}} folds the list away.
 
-The calendar fills itself from what is already in the app: tournaments from your recorded speeches and from Debate Directory, practice speeches (speeches with no tournament), due dates, ticked items, and each time a skill level went up or down.
+The calendar fills itself from what is already in the app: tournaments from your recorded speeches and from Debate Directory, practice speeches, due dates, ticked items, and each change of skill level.
 
 ### Add a tournament you plan to go to
 
@@ -25,3 +25,5 @@ The calendar fills itself from what is already in the app: tournaments from your
 To change or remove it, click its day, then {{Edit}} or {{Delete}}. Your coach can change it too. Once you record speeches from a tournament on those days, the real tournament takes the planned one's place.
 
 ![A planned tournament on its day](shot:s-plan-day)
+
+> **Optional.** Your calendar can also be added to Google Calendar. See [your profile](#your-profile).

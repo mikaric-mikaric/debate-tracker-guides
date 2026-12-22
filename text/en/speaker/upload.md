@@ -1,15 +1,12 @@
 ## Upload a speech
 
-> **Optional.** Only if the site has speech transcription. Otherwise the form is greyed out.
+Open the {{Upload speech}} tab. Send a recording of one speech: audio or video up to 200 MB. Use an audio file if the video is larger.
 
-Record your speech, then send the recording. The site turns it into text and then deletes the recording.
+1. Click the file box and pick the recording.
+2. Fill in the details. All of them are optional, and you can change them later: the tournament and its date, the round, your position, the result, your speaker points, the motion, and the language you spoke.
+3. Write your {{Self-study notes}} if you want. Only you and your team see them.
+4. Click {{Upload}}.
 
-1. Open the {{Upload speech}} tab.
-2. Click the file button and choose the recording. Use one speech per file, audio or video, up to 200 MB.
-3. In {{Language spoken}}, choose the language, or leave {{Detect automatically}}.
-4. Fill in the {{Details of the speech}}: {{Tournament}}, {{Round}}, {{Position}} and so on. All are optional, and you can add them later.
-5. Click {{Upload}}.
+![Uploading a speech](shot:s-upload)
 
-![The upload form](shot:s-upload)
-
-The transcript is usually ready within a few minutes. You can keep working meanwhile: the {{Speeches}} tab shows the progress.
+The transcript is usually ready within a few minutes. The recording is then deleted from the server; the transcript stays. Your team can read the transcript and leave feedback.

@@ -1,17 +1,11 @@
 ## Upload a speech for a pupil
 
-> **Optional.** Only if the site has speech transcription.
+Open the {{Upload speech}} tab and choose the pupil in {{Speaker}}. The steps are the same as for a speaker: choose the recording, fill in the details and click {{Upload}}.
 
-1. Open the {{Upload speech}} tab.
-2. Choose the recording.
-3. In {{Speaker}}, choose whose speech it is.
-4. Fill in the details if you know them.
+![Uploading for a pupil](shot:k-upload)
 
-![Choosing the recording and the speaker](shot:k-upload)
+Add your notes in {{Coach feedback}} if you want. Your pupil sees them under the speech.
 
-5. You can write {{Coach feedback}} right away.
-6. Click {{Upload}}.
+![Coach feedback when uploading](shot:k-upload-notes)
 
-![Coach feedback and the Upload button](shot:k-upload-notes)
-
-The speech belongs to the speaker, not to the team. If the speaker moves to another team, their new coach sees it, and you no longer do.
+Recordings are transcribed on this server and then deleted. The transcripts stay.

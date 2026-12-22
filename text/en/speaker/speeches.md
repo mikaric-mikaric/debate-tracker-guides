@@ -1,23 +1,13 @@
-## Read your speeches
+## Your speeches
 
-1. Open the {{Speeches}} tab.
-2. Click one of {{Your newest speeches}}, or click a tournament to see all its rounds.
+The {{Speeches}} tab lists your speeches, newest first, then by tournament. Click a tournament to see its rounds, and a round to open a speech.
 
-![The speeches tab](shot:s-speeches)
-
-A tournament lists its rounds in order, with both speakers' speeches. Click a round to open it, or {{All tournaments}} to go back.
+![Speeches by tournament](shot:s-speeches)
 
 ![The rounds of a tournament](shot:s-rounds)
 
-### One speech
+An open speech shows the transcript. Use {{Edit notes}} to change your self-study notes, {{Edit details}} for the tournament details, and {{Edit transcript}} to correct the text. Only you can delete a speech, with {{Delete}}. Your coach can change the notes and transcript too.
 
-At the top are the details, the length and your words per minute. Below them:
+![A speech](shot:s-speech)
 
-- {{Self-study notes}}: your own notes. Click {{Write notes}} or {{Edit notes}}.
-- {{Coach feedback}}: written by your coach.
-- {{Edit details}}: change the tournament, round, result or motion.
-- {{Edit transcript}}: correct mistakes in the text.
-- {{Copy}}: copy the whole transcript.
-- {{Delete}}: deletes the speech, its transcript and all feedback. This cannot be undone.
-
-![Notes and buttons of a speech](shot:s-speech)
+A speech belongs to you, not to the team. If you move to another team, your new partner and coach see your earlier speeches, and the old ones no longer show.

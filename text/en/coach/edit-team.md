@@ -1,10 +1,11 @@
-## Change or delete a team
+## Edit, change or delete
 
-The buttons are at the top right of the team page.
+On the team or group page, click {{Edit team}} or {{Edit group}} to change its name or its pupils. Use the same box to add a pupil: type their email on a new line.
 
-![Edit team and Delete team](shot:k-header)
+![The team header](shot:k-header)
 
-- {{Edit team}}: change the name, or replace a pupil by entering another email. A pupil you replace loses access to the team. Their progress comes back if you add them again.
-- {{Delete team}}: deletes the team with its skills, debates, materials and progress. The pupils' speeches are kept, because they belong to the speakers.
+If you replace a pupil, they lose access to the team. Their progress comes back if you add them again.
+
+To delete a team or group, click {{Delete team}} or {{Delete group}}. Everything in it goes: skills, debates, materials, motions, reference files and progress. The speakers and students keep their accounts and their speeches. This cannot be undone.
 
 ![Editing a team](shot:k-edit-team)

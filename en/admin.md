@@ -1,42 +1,41 @@
 # Debate tracker: Admin guide
 
-As an admin you manage the whole site: people, teams and the default skills for new teams. You can also open any team and change anything in it.
+As an admin you can do everything a coach can, in every team and group, and you have the **Control panel**. Only admins can make accounts for people, reset passwords, change the default skills and make backups.
 
 The steps below say "click"; on a phone, tap.
-
-## Contents
-
-- [The control panel](#the-control-panel)
-- [Sign in](#sign-in)
-- [First sign-in with a temporary password](#first-sign-in-with-a-temporary-password)
-- [People](#people)
-- [Teams](#teams)
-- [Default skills](#default-skills)
-- [Work inside a team](#work-inside-a-team)
-- [Backups and email](#backups-and-email)
-- [Your account](#your-account)
-- [Forgot your password](#forgot-your-password)
-
-## The control panel
-
-Click **Control panel** in the bar at the top. It is also the page you see after you sign in. To open a team, choose it in the list next to it.
 
 ![The control panel](../images/en/a-panel.png)
 
 <img src="../images/en/a-panel.phone.png" alt="The control panel (on a phone)" width="260">
 
+The control panel has these parts: people, teams and groups, default skills, and the backup. You can also open any team from the list at the top of the page.
+
+## Contents
+
+- [Sign in](#sign-in)
+- [Choose your password](#choose-your-password)
+- [Find your way around](#find-your-way-around)
+- [People](#people)
+- [Teams and groups](#teams-and-groups)
+- [Default skills](#default-skills)
+- [Work inside a team](#work-inside-a-team)
+- [Backups and email](#backups-and-email)
+- [Your profile](#your-profile)
+- [Forgot your password](#forgot-your-password)
+
 ## Sign in
 
-1. Open the address of your Debate tracker site.
-2. Enter your **Email** (1) and **Password** (2), then click **Sign in** (3).
+Enter your **Email** and **Password**, then click **Sign in**.
 
 ![The sign-in page](../images/en/login.png)
 
 <img src="../images/en/login.phone.png" alt="The sign-in page (on a phone)" width="260">
 
-If your site shows **Continue with Google** (4), you can sign in with your Google account instead. The first time, you choose whether you are a speaker or a coach.
+If you forgot your password, click **Forgot password?**.
 
-> **Optional.** **Continue with Google** shows only if the site has Google sign-in turned on.
+![Other ways to sign in](../images/en/login-links.png)
+
+> **Optional.** **Continue with Google** signs you in with your Google account, if your account is connected to it. See [your profile](#your-profile).
 
 ### Language and theme
 
@@ -44,19 +43,44 @@ The buttons at the top right of every page switch the language and the colours. 
 
 ![Language and theme buttons](../images/en/login-tools.png)
 
-## First sign-in with a temporary password
+## Choose your password
 
-If an admin made your account, they give you a temporary password. Sign in with it, and the site asks you to choose your own:
+When an admin adds you, you get a temporary password. It is shown to the admin only once, so ask for it. The first time you sign in, the page asks you to choose your own.
 
-1. Enter the **Temporary password** (1).
-2. Enter a **New password** of at least 10 characters (2), and enter it again (3).
-3. Click **Save password** (4).
+![Choosing a password](../images/en/first-password.png)
 
-![Choosing your own password](../images/en/first-password.png)
+1. Enter the **Temporary password**.
+2. Enter a **New password** of at least 10 characters, and repeat it.
+3. Click **Save password**.
+
+You are signed in with the new password from now on.
+
+## Find your way around
+
+The black bar at the top of every page holds the main buttons. On a phone, they sit in two or three rows.
+
+- **Language and theme**: the letter buttons and the moon or sun button.
+- **Team list**: opens another of your teams or groups. It shows only if you have more than one.
+- **Your name**: opens [your profile](#your-profile).
+- **Create team or group**: for coaches.
+- **Control panel**: for admins.
+- **Sign out**: signs you out on this device.
+
+![The bar for a speaker](../images/en/nav.png)
+
+<img src="../images/en/nav.phone.png" alt="The bar for a speaker (on a phone)" width="260">
+
+![The bar for a coach](../images/en/nav-coach.png)
+
+<img src="../images/en/nav-coach.phone.png" alt="The bar for a coach (on a phone)" width="260">
+
+![The bar for an admin](../images/en/nav-admin.png)
+
+<img src="../images/en/nav-admin.phone.png" alt="The bar for an admin (on a phone)" width="260">
 
 ## People
 
-Most people make their own account. You add people yourself only when they cannot, and you change roles, reset passwords and delete accounts.
+The **Control panel** lists everyone with an account. Each row has their name, email and role.
 
 ![The list of people](../images/en/a-people.png)
 
@@ -65,59 +89,45 @@ Most people make their own account. You add people yourself only when they canno
 ### Add a person
 
 1. Click **Add person**.
-2. Enter the **Full name** and **Email**, and choose the **Role**.
+2. Enter the name and the email, and choose the role: speaker, coach or admin.
 3. Click **Save**.
 
 ![Adding a person](../images/en/a-add-person.png)
 
-The site shows a temporary password once. Give it to the person together with their email. They choose their own password when they first sign in.
+The person gets a temporary password. It is shown to you only once, so give it to them. They choose their own when they sign in.
 
-![The temporary password](../images/en/a-temp-password.png)
+![A temporary password](../images/en/a-temp-password.png)
 
-### Change a role or a name
+### Change, reset or delete
 
-Click **Edit** in the person's row. This is the only way to make someone an admin.
+- **Edit**: change the name, email or role. Only this makes someone an admin.
+- **Reset password**: makes a new temporary password, signs the person out, and disconnects their Google account.
+- **Delete**: removes the account. Their speeches and comments are removed too. If they are in a team, replace them there first.
 
 ![Editing a person](../images/en/a-edit-person.png)
 
-### Reset a password
-
-Click **Reset password** in the person's row, then **Reset password** again. They are signed out and get a new temporary password, shown to you once.
-
 ![Resetting a password](../images/en/a-reset.png)
 
-> **Optional.** On sites that send email, people can reset their own password with **Forgot password?**.
+## Teams and groups
 
-### Delete a person
-
-Click **Delete** in the person's row. Their levels, speeches, comments and completion dates are deleted too. If they are a coach or speaker in a team, replace them in that team first.
-
-## Teams
+The control panel lists every team and group. Click **Create team or group** to add one.
 
 ![The list of teams](../images/en/a-teams.png)
 
-### Create a team
-
-1. Click **Create team**. The button works once there is at least one coach and two speakers.
-2. Enter the **Team name** and choose the **Coach**.
-3. For each speaker, type their email, or start typing a name and pick it from the list.
+1. Choose the **Kind**: a team (1 to 5 speakers, with skills) or a group (5 to 30 students, without skills).
+2. Enter the name and choose the **Coach**.
+3. Enter the speakers' emails, one per line, or find them by name.
 4. Click **Save**.
 
 ![Creating a team](../images/en/a-create-team.png)
 
-Any coach or admin can be a team's coach. A speaker can be in many teams.
-
-### Change, open or delete a team
-
-- **Edit**: change the name, the coach or a speaker.
-- The team's name opens the team page.
-- **Delete**: deletes the team with its skills, debates, materials and progress. The people and their speeches stay.
+You can change a team or group's name, coach and pupils later with **Edit**, and delete it with **Delete**. Deleting removes its skills, debates, materials, motions, reference files and progress. The speakers and students keep their accounts and speeches.
 
 ## Default skills
 
-Every new team starts with these skills, in this order. Each team gets its own copy, so changing this list does not change teams that already exist.
+Every new team starts with these skills, in this order. Each team gets its own copy, so changing this list does not change teams that already exist. Groups have no skills.
 
-- **Add skill**: adds a skill at the end.
+- **Add default skill**: adds a skill at the end.
 - The arrows (**Move up** and **Move down**): change the order.
 - **Edit** and **Delete**: change or remove a skill.
 
@@ -125,47 +135,78 @@ Every new team starts with these skills, in this order. Each team gets its own c
 
 ## Work inside a team
 
-Open a team from the list at the top, or click its name in the control panel. You see the same page as its coach, with all buttons. Unlike a coach, you can also set either speaker's skill levels and notes, and correct or delete any speech.
+Open a team from the list at the top, or from the control panel. You see the same page as its coach, with all the buttons. Unlike a coach, you can also set either speaker's skill levels and notes, and correct or delete any speech.
 
 ![Setting a level for a speaker](../images/en/a-team.png)
-
-On the **Calendar** tab you can add, change and delete planned tournaments for either speaker, as a coach can.
 
 The coach guide and the speaker guide explain each part of the team page.
 
 ## Backups and email
 
-The server saves a copy of the whole database every day. Now and then, click **Download backup** and keep the file somewhere else, in case the server is lost. It holds accounts, progress and transcripts, so keep it private.
-
-> **Optional.** On sites that send email, **Send me a test email** checks that email works.
+The server saves a copy of the whole database every day. Download one now and then, and keep it somewhere else, in case the server is lost. It holds accounts, progress and transcripts, so keep it private.
 
 ![Backup and test email](../images/en/a-backup.png)
 
-## Your account
+- **Download backup**: saves the database to your computer.
+- **Send me a test email**: sends a test email, to check that reminders and password links can be sent.
 
-The black bar at the top of every page holds your account. On a phone, the same buttons sit in two or three rows.
+If email is off, people cannot reset their own password. Ask the person who runs the server to turn it on.
 
-![The bar at the top](../images/en/nav-admin.png)
+## Your profile
 
-<img src="../images/en/nav-admin.phone.png" alt="The bar at the top (on a phone)" width="260">
+Click your name at the top of the page to open your profile. It has these parts.
 
-- **Language and theme**: the letter buttons and the moon or sun button, as on the sign-in page.
-- **Team list**: opens another of your teams.
-- **Change password**: enter the **Current password**, then the new one twice. You stay signed in here, and your other devices are signed out.
-- **Sign out**: signs you out on this device.
+![Your profile](../images/en/profile.png)
 
-![Changing your password](../images/en/change-password.png)
+### Name and password
+
+Change your name with **Save name**. To change your password, click **Change password**, enter your **Current password** and the new one twice. Changing it signs you out on your other devices.
+
+![Changing the password](../images/en/change-password.png)
+
+### Google account
+
+> **Optional.** Only if the site has Google sign-in.
+
+Click **Connect Google** to sign in with Google too. Only the Google account with the same email address as yours can be connected. To disconnect it, you need a password first.
+
+### Email reminders
+
+> **Optional.** Only on sites that send email.
+
+With **Email reminders** on, you get an email the day before something is due. **Turn off** stops them.
+
+![Email reminders](../images/en/profile-reminders.png)
+
+### Google Calendar
+
+> **Optional.** Speakers and coaches only.
+
+Click **Connect Google Calendar** to make a private link. Then click **Add to Google Calendar**, and Google Calendar reads the link by itself, usually every few hours. Other calendar apps can use the same link. Anyone with the link can see the events, so keep it private. **Turn off the calendar link** stops it.
+
+![The Google Calendar part](../images/en/profile-calendar.png)
+
+For a speaker, the calendar lists the due dates you have not ticked off and your planned tournaments. For a coach, it lists the due dates that not both speakers have ticked off, and both speakers' planned tournaments.
+
+### Shared materials
+
+Coaches and admins find the link to their page of shared materials here. See [sharing](#share-materials).
 
 ## Forgot your password
 
-> **Optional.** Only on sites that send email. Otherwise, ask an admin to reset your password.
+> **Optional.** Only on sites that send email. Otherwise ask an admin to reset it.
 
 1. On the sign-in page, click **Forgot password?**.
-2. Enter your email and click **Send link**.
-3. Open the link in the email and choose a new password.
+
+   ![The link to reset a password](../images/en/login-links.png)
+
+2. Enter the email you sign in with and click **Send link**.
+3. Open the link in the email and choose a **New password**.
 
 ![Asking for a new password](../images/en/forgot.png)
 
+If you do not get the email, check your spam folder. The page says the same thing whether or not the address has an account, so nobody can use it to find out who has one.
+
 ---
 
-*Written for Debate tracker 1.17.2. The pictures show made-up people and teams.*
+*Written for Debate tracker 1.28.0. The pictures show made-up people and teams.*

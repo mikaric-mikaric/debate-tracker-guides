@@ -1,12 +1,11 @@
-## Comment on a speech
+## Feedback and comments
 
-Under the notes is the {{Transcript}}, split into paragraphs. You, your partner and your coach can comment on each paragraph.
+Your coach can leave feedback on the whole speech and on single paragraphs. You see it under the speech, with the paragraph it is about.
 
-1. Click {{Comment}} next to the paragraph. On a phone, the button is under the paragraph, and {{1 comment}} opens the comments that are already there.
-2. Write the comment and click {{Add comment}}.
+![Comments on a speech](shot:s-comments)
 
-![Comments next to the transcript, on a computer and on a phone](shot:s-comments)
+You can also comment on a paragraph yourself. Click {{Add comment}} next to it, type your comment and click {{Save}}.
 
-![Writing a comment](shot:s-comment-dialog)
+![Adding a comment](shot:s-comment-dialog)
 
-To comment on the whole speech, click {{Add feedback}} at the bottom, under {{Feedback on the whole speech}}. You can edit or delete your own comments.
+You can edit or delete your own comments. Your coach can too.

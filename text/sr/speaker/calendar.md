@@ -1,6 +1,6 @@
 ## Kalendar
 
-Kartica {{Calendar}} prikazuje dva meseca odjednom. Na svakom danu su male oznake za ono što se tog dana desilo ili tada ističe.
+Kartica {{Calendar}} prikazuje dva meseca odjednom. Svaki dan ima male oznake za ono što se tog dana desilo ili ističe.
 
 ![Kalendar](shot:s-calendar)
 
@@ -11,7 +11,7 @@ Kartica {{Calendar}} prikazuje dva meseca odjednom. Na svakom danu su male oznak
 5. {{Both speakers}} ili jedno ime: prikazuje događaje oba govornika ili samo jednog.
 6. Legenda objašnjava oznake. Isključi polje da sakriješ tu vrstu događaja. {{Hide legend}} skuplja listu.
 
-Kalendar se sam popunjava iz onoga što je već u aplikaciji: turniri iz tvojih snimljenih govora i sa sajta [[Debate Directory]], govori sa treninga (govori bez turnira), rokovi, štiklirane stavke i svaka promena nivoa veštine nagore ili nadole.
+Kalendar se sam popunjava iz onoga što je već u aplikaciji: turniri iz tvojih snimljenih govora i sa sajta [[Debate Directory]], govori sa treninga, rokovi, štiklirane stavke i svaka promena nivoa veštine.
 
 ### Dodaj turnir na koji planiraš da ideš
 
@@ -25,3 +25,5 @@ Kalendar se sam popunjava iz onoga što je već u aplikaciji: turniri iz tvojih 
 Da ga izmeniš ili ukloniš, klikni na njegov dan, pa na {{Edit}} ili {{Delete}}. To može i tvoj trener. Kada snimiš govore sa turnira u tim danima, pravi turnir zauzima mesto planiranog.
 
 ![Planirani turnir na svom danu](shot:s-plan-day)
+
+> **Opciono.** Kalendar može da se doda i u Google Calendar. Vidi [svoj profil](#svoj-profil).

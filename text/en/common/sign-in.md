@@ -1,13 +1,14 @@
 ## Sign in
 
-1. Open the address of your Debate tracker site.
-2. Enter your {{Email}} (1) and {{Password}} (2), then click {{Sign in}} (3).
+Enter your {{Email}} and {{Password}}, then click {{Sign in}}.
 
 ![The sign-in page](shot:login)
 
-If your site shows {{Continue with Google}} (4), you can sign in with your Google account instead. The first time, you choose whether you are a speaker or a coach.
+If you forgot your password, click {{Forgot password?}}.
 
-> **Optional.** {{Continue with Google}} shows only if the site has Google sign-in turned on.
+![Other ways to sign in](shot:login-links)
+
+> **Optional.** {{Continue with Google}} signs you in with your Google account, if your account is connected to it. See [your profile](#your-profile).
 
 ### Language and theme
 

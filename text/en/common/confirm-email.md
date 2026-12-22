@@ -1,7 +1,9 @@
-### Confirm your email
+## Confirm your email
 
 > **Optional.** Only on sites that send email.
 
-After you sign up, the site sends you an email with a link. Open it to confirm that the address is yours. Until then a bar at the top of the page reminds you. If the email did not arrive, check your spam folder, then click {{Send the link again}}.
+After you sign up, we send a link to your email address. Open it to confirm the address. Until then the page asks you to confirm it.
 
-![The reminder to confirm your email](shot:confirm-notice)
+![Waiting for the link](shot:confirm-notice)
+
+No link? Click {{Send the link again}}. Check your spam folder too.

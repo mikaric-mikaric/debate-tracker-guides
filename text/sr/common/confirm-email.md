@@ -1,7 +1,9 @@
-### Potvrdi imejl
+## Potvrdi imejl
 
 > **Opciono.** Samo na sajtovima koji šalju imejl.
 
-Posle pravljenja naloga sajt ti šalje imejl sa linkom. Otvori ga da potvrdiš da je adresa tvoja. Do tada te traka na vrhu stranice podseća na to. Ako imejl nije stigao, proveri neželjenu poštu, pa klikni na {{Send the link again}}.
+Kada se prijaviš, šaljemo link na tvoju adresu imejla. Otvori ga da potvrdiš adresu. Dok to ne uradiš, stranica traži da je potvrdiš.
 
-![Podsetnik da potvrdiš imejl](shot:confirm-notice)
+![Čeka se link](shot:confirm-notice)
+
+Nema linka? Klikni na {{Send the link again}}. Pogledaj i fasciklu neželjene pošte.

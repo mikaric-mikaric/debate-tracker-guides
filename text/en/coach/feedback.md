@@ -1,16 +1,13 @@
-## Give feedback on a speech
+## Feedback on speeches
 
-1. Open the {{Speeches}} tab and click the speech.
-2. In {{Coach feedback}}, click {{Write feedback}} or {{Edit feedback}}.
+Open a speech from the {{Speeches}} tab. You can read the transcript and comment:
+
+- **{{Coach feedback}}**: your notes on the whole speech, shown to the speaker.
+- **{{Add comment}}** on a paragraph: a comment on that part of the transcript.
+- **Corrections**: {{Edit transcript}} fixes the text the transcription got wrong.
 
 ![Coach feedback on a speech](shot:k-feedback)
 
-### Comment on a paragraph
+![Comments on the whole speech](shot:k-whole)
 
-Under the feedback is the {{Transcript}}. Click {{Comment}} next to a paragraph to comment on that part. Your speakers can comment too, and everyone in the team sees all comments.
-
-![Comments next to the transcript](shot:s-comments)
-
-To comment on the whole speech, click {{Add feedback}} at the bottom.
-
-![Feedback on the whole speech](shot:k-whole)
+Comments from visitors (people outside the team) also show here. You can delete them.

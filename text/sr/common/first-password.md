@@ -1,9 +1,11 @@
-## Prva prijava sa privremenom lozinkom
+## Izaberi lozinku
 
-Ako ti je nalog napravio administrator, od njega dobijaš privremenu lozinku. Prijavi se sa njom, a sajt će tražiti da izabereš svoju:
+Kada te administrator doda, dobijaš privremenu lozinku. Administratoru se prikaže samo jednom, pa je zatraži. Prvi put kada se prijaviš, stranica traži da izabereš svoju.
 
-1. Unesi {{Temporary password}} (1).
-2. Unesi novu lozinku od najmanje 10 znakova (2), pa je ponovi (3).
-3. Klikni na {{Save password}} (4).
+![Biranje lozinke](shot:first-password)
 
-![Izbor sopstvene lozinke](shot:first-password)
+1. Upiši {{Temporary password}}.
+2. Upiši {{New password}} od najmanje 10 znakova i ponovi je.
+3. Klikni na {{Save password}}.
+
+Od sada se prijavljuješ novom lozinkom.

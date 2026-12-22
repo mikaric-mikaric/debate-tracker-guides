@@ -1,42 +1,41 @@
-# Debate tracker: Uputstvo za administratore
+# Debate tracker: uputstvo za administratore
 
-Kao administrator upravljaš celim sajtom: osobama, timovima i podrazumevanim veštinama za nove timove. Možeš i da otvoriš bilo koji tim i promeniš bilo šta u njemu.
+Kao administrator možeš sve što može trener, u svakom timu i grupi, i imaš **Kontrolna tabla**. Samo administratori prave naloge za ljude, resetuju lozinke, menjaju podrazumevane veštine i prave rezervne kopije.
 
-Koraci ispod kažu „klikni“; na telefonu dodirni.
-
-## Sadržaj
-
-- [Kontrolna tabla](#kontrolna-tabla)
-- [Prijava](#prijava)
-- [Prva prijava sa privremenom lozinkom](#prva-prijava-sa-privremenom-lozinkom)
-- [Osobe](#osobe)
-- [Timovi](#timovi)
-- [Podrazumevane veštine](#podrazumevane-veštine)
-- [Rad u timu](#rad-u-timu)
-- [Rezervne kopije i imejl](#rezervne-kopije-i-imejl)
-- [Tvoj nalog](#tvoj-nalog)
-- [Zaboravljena lozinka](#zaboravljena-lozinka)
-
-## Kontrolna tabla
-
-Klikni na **Kontrolna tabla** u traci na vrhu. To je i stranica koja se otvara posle prijave. Tim otvaraš izborom sa spiska pored.
+Koraci ispod kažu "klikni"; na telefonu dodirni.
 
 ![Kontrolna tabla](../images/sr-Latn/a-panel.png)
 
 <img src="../images/sr-Latn/a-panel.phone.png" alt="Kontrolna tabla (na telefonu)" width="260">
 
+Kontrolna tabla ima ove delove: ljude, timove i grupe, podrazumevane veštine i rezervnu kopiju. Bilo koji tim možeš da otvoriš i sa spiska na vrhu stranice.
+
+## Sadržaj
+
+- [Prijava](#prijava)
+- [Izaberi lozinku](#izaberi-lozinku)
+- [Snalaženje](#snalaženje)
+- [Ljudi](#ljudi)
+- [Timovi i grupe](#timovi-i-grupe)
+- [Podrazumevane veštine](#podrazumevane-veštine)
+- [Rad u timu](#rad-u-timu)
+- [Rezervne kopije i imejl](#rezervne-kopije-i-imejl)
+- [Svoj profil](#svoj-profil)
+- [Zaboravljena lozinka](#zaboravljena-lozinka)
+
 ## Prijava
 
-1. Otvori adresu svog Debate tracker sajta.
-2. Unesi **Imejl** (1) i **Lozinka** (2), pa klikni na **Prijavi se** (3).
+Upiši svoj **Imejl** i **Lozinka**, pa klikni na **Prijavi se**.
 
 ![Stranica za prijavu](../images/sr-Latn/login.png)
 
 <img src="../images/sr-Latn/login.phone.png" alt="Stranica za prijavu (na telefonu)" width="260">
 
-Ako sajt prikazuje dugme **Nastavi preko Google naloga** (4), možeš da se prijaviš i preko svog Google naloga. Prvi put biraš da li si govornik ili trener.
+Ako si zaboravio lozinku, klikni na **Zaboravljena lozinka?**.
 
-> **Opciono.** Dugme **Nastavi preko Google naloga** postoji samo ako je na sajtu uključena prijava preko Google naloga.
+![Drugi načini za prijavu](../images/sr-Latn/login-links.png)
+
+> **Opciono.** **Nastavi preko Google naloga** te prijavljuje preko Google naloga, ako je tvoj nalog povezan sa njim. Vidi [svoj profil](#svoj-profil).
 
 ### Jezik i izgled
 
@@ -44,80 +43,91 @@ Dugmad u gornjem desnom uglu svake stranice menjaju jezik i boje. **c** je engle
 
 ![Dugmad za jezik i izgled](../images/sr-Latn/login-tools.png)
 
-## Prva prijava sa privremenom lozinkom
+## Izaberi lozinku
 
-Ako ti je nalog napravio administrator, od njega dobijaš privremenu lozinku. Prijavi se sa njom, a sajt će tražiti da izabereš svoju:
+Kada te administrator doda, dobijaš privremenu lozinku. Administratoru se prikaže samo jednom, pa je zatraži. Prvi put kada se prijaviš, stranica traži da izabereš svoju.
 
-1. Unesi **Privremena lozinka** (1).
-2. Unesi novu lozinku od najmanje 10 znakova (2), pa je ponovi (3).
-3. Klikni na **Sačuvaj lozinku** (4).
+![Biranje lozinke](../images/sr-Latn/first-password.png)
 
-![Izbor sopstvene lozinke](../images/sr-Latn/first-password.png)
+1. Upiši **Privremena lozinka**.
+2. Upiši **Nova lozinka** od najmanje 10 znakova i ponovi je.
+3. Klikni na **Sačuvaj lozinku**.
 
-## Osobe
+Od sada se prijavljuješ novom lozinkom.
 
-Većina ljudi sama pravi nalog. Osobe dodaješ samo kada one to ne mogu, a menjaš uloge, daješ nove lozinke i brišeš naloge.
+## Snalaženje
 
-![Spisak osoba](../images/sr-Latn/a-people.png)
+Crna traka na vrhu svake stranice sadrži glavna dugmad. Na telefonu su poredana u dva ili tri reda.
 
-<img src="../images/sr-Latn/a-people.phone.png" alt="Spisak osoba (na telefonu)" width="260">
+- **Jezik i izgled**: dugmad sa slovima i dugme sa mesecom ili suncem.
+- **Spisak timova**: otvara drugi tvoj tim ili grupu. Prikazuje se samo ako imaš više od jednog.
+- **Tvoje ime**: otvara [svoj profil](#svoj-profil).
+- **Napravi tim ili grupu**: za trenere.
+- **Kontrolna tabla**: za administratore.
+- **Odjavi se**: odjavljuje te na ovom uređaju.
+
+![Traka za govornika](../images/sr-Latn/nav.png)
+
+<img src="../images/sr-Latn/nav.phone.png" alt="Traka za govornika (na telefonu)" width="260">
+
+![Traka za trenera](../images/sr-Latn/nav-coach.png)
+
+<img src="../images/sr-Latn/nav-coach.phone.png" alt="Traka za trenera (na telefonu)" width="260">
+
+![Traka za administratora](../images/sr-Latn/nav-admin.png)
+
+<img src="../images/sr-Latn/nav-admin.phone.png" alt="Traka za administratora (na telefonu)" width="260">
+
+## Ljudi
+
+**Kontrolna tabla** prikazuje sve koji imaju nalog. Svaki red ima ime, imejl i ulogu.
+
+![Spisak ljudi](../images/sr-Latn/a-people.png)
+
+<img src="../images/sr-Latn/a-people.phone.png" alt="Spisak ljudi (na telefonu)" width="260">
 
 ### Dodaj osobu
 
 1. Klikni na **Dodaj osobu**.
-2. Upiši **Ime i prezime** i **Imejl** i izaberi **Uloga**.
+2. Upiši ime i imejl i izaberi ulogu: govornik, trener ili administrator.
 3. Klikni na **Sačuvaj**.
 
 ![Dodavanje osobe](../images/sr-Latn/a-add-person.png)
 
-Sajt jednom prikazuje privremenu lozinku. Daj je toj osobi zajedno sa imejlom. Svoju lozinku bira pri prvoj prijavi.
+Osoba dobija privremenu lozinku. Prikaže se samo jednom, pa je daj njoj. Ona bira svoju kada se prijavi.
 
 ![Privremena lozinka](../images/sr-Latn/a-temp-password.png)
 
-### Promeni ulogu ili ime
+### Izmena, reset ili brisanje
 
-Klikni na **Izmeni** u redu te osobe. Samo tako neko može da postane administrator.
+- **Izmeni**: menja ime, imejl ili ulogu. Samo ovo nekoga čini administratorom.
+- **Nova lozinka**: pravi novu privremenu lozinku, odjavljuje osobu i odvezuje njen Google nalog.
+- **Obriši**: briše nalog. Njeni govori i komentari se takođe brišu. Ako je u timu, prvo je zameni.
 
 ![Izmena osobe](../images/sr-Latn/a-edit-person.png)
 
-### Nova lozinka
+![Reset lozinke](../images/sr-Latn/a-reset.png)
 
-Klikni na **Nova lozinka** u redu te osobe, pa ponovo na **Nova lozinka**. Osoba se odjavljuje i dobija novu privremenu lozinku, koja se tebi prikazuje jednom.
+## Timovi i grupe
 
-![Davanje nove lozinke](../images/sr-Latn/a-reset.png)
-
-> **Opciono.** Na sajtovima koji šalju imejl ljudi mogu sami da dobiju novu lozinku preko **Zaboravljena lozinka?**.
-
-### Obriši osobu
-
-Klikni na **Obriši** u redu te osobe. Brišu se i njeni nivoi, govori, komentari i datumi završetka. Ako je trener ili govornik u nekom timu, prvo je zameni u tom timu.
-
-## Timovi
+Kontrolna tabla prikazuje svaki tim i grupu. Klikni na **Napravi tim ili grupu** da dodaš jedan.
 
 ![Spisak timova](../images/sr-Latn/a-teams.png)
 
-### Napravi tim
-
-1. Klikni na **Napravi tim**. Dugme radi kada postoje bar jedan trener i dva govornika.
-2. Upiši **Ime tima** i izaberi **Trener**.
-3. Za svakog govornika upiši imejl ili počni da kucaš ime i izaberi ga sa spiska.
+1. Izaberi **Vrsta**: tim (od 1 do 5 govornika, sa veštinama) ili grupu (od 5 do 30 učenika, bez veština).
+2. Upiši naziv i izaberi **Trener**.
+3. Upiši imejlove govornika, jedan po redu, ili ih pronađi po imenu.
 4. Klikni na **Sačuvaj**.
 
 ![Pravljenje tima](../images/sr-Latn/a-create-team.png)
 
-Trener tima može biti bilo koji trener ili administrator. Govornik može biti u više timova.
-
-### Izmeni, otvori ili obriši tim
-
-- **Izmeni**: promeni ime, trenera ili govornika.
-- Ime tima otvara stranicu tima.
-- **Obriši**: briše tim sa veštinama, debatama, materijalima i napretkom. Osobe i njihovi govori ostaju.
+Naziv, trenera i učenike možeš kasnije da menjaš sa **Izmeni**, a da obrišeš sa **Obriši**. Brisanje briše veštine, debate, materijale, teze, fajlove i napredak. Govornici i učenici zadržavaju naloge i govore.
 
 ## Podrazumevane veštine
 
-Svaki novi tim počinje sa ovim veštinama, ovim redom. Svaki tim dobija svoju kopiju, pa izmena ove liste ne menja timove koji već postoje.
+Svaki novi tim počinje sa ovim veštinama, ovim redom. Svaki tim dobija svoju kopiju, pa promena ove liste ne menja postojeće timove. Grupe nemaju veštine.
 
-- **Dodaj veštinu**: dodaje veštinu na kraj.
+- **Dodaj podrazumevanu veštinu**: dodaje veštinu na kraj.
 - Strelice (**Pomeri gore** i **Pomeri dole**): menjaju redosled.
 - **Izmeni** i **Obriši**: menjaju ili uklanjaju veštinu.
 
@@ -125,47 +135,78 @@ Svaki novi tim počinje sa ovim veštinama, ovim redom. Svaki tim dobija svoju k
 
 ## Rad u timu
 
-Otvori tim sa spiska na vrhu ili klikni na njegovo ime na kontrolnoj tabli. Vidiš istu stranicu kao njegov trener, sa svim dugmadima. Za razliku od trenera, možeš da postaviš nivoe i beleške za oba govornika i da ispraviš ili obrišeš bilo koji govor.
+Otvori tim sa spiska na vrhu ili sa kontrolne table. Vidiš istu stranicu kao njegov trener, sa svim dugmadima. Za razliku od trenera, možeš da postaviš nivoe i beleške za oba govornika i da ispraviš ili obrišeš bilo koji govor.
 
 ![Postavljanje nivoa za govornika](../images/sr-Latn/a-team.png)
-
-Na kartici **Kalendar** možeš da dodaš, izmeniš i obrišeš planirane turnire za oba govornika, kao i trener.
 
 Uputstva za trenere i za govornike opisuju svaki deo stranice tima.
 
 ## Rezervne kopije i imejl
 
-Server svakog dana čuva kopiju cele baze. S vremena na vreme klikni na **Preuzmi rezervnu kopiju** i sačuvaj fajl negde drugde, za slučaj da se server izgubi. U njoj su nalozi, napredak i transkripti, pa je čuvaj privatno.
-
-> **Opciono.** Na sajtovima koji šalju imejl, **Pošalji mi probni imejl** proverava da li imejl radi.
+Server svaki dan čuva kopiju cele baze. Povremeno preuzmi jednu i čuvaj je na drugom mestu, za slučaj da se server izgubi. Sadrži naloge, napredak i transkripte, pa je čuvaj za sebe.
 
 ![Rezervna kopija i probni imejl](../images/sr-Latn/a-backup.png)
 
-## Tvoj nalog
+- **Preuzmi rezervnu kopiju**: čuva bazu na tvoj računar.
+- **Pošalji mi probni imejl**: šalje probni imejl, da proveriš da podsetnici i linkovi za lozinku mogu da se pošalju.
 
-Crna traka na vrhu svake stranice služi za tvoj nalog. Na telefonu su ista dugmad u dva ili tri reda.
+Ako imejl nije uključen, ljudi ne mogu sami da resetuju lozinku. Zamoli onoga ko vodi server da ga uključi.
 
-![Traka na vrhu](../images/sr-Latn/nav-admin.png)
+## Svoj profil
 
-<img src="../images/sr-Latn/nav-admin.phone.png" alt="Traka na vrhu (na telefonu)" width="260">
+Klikni na svoje ime na vrhu stranice da otvoriš profil. Ima ove delove.
 
-- **Jezik i izgled**: dugmad sa slovima i dugme sa mesecom ili suncem, kao na stranici za prijavu.
-- **Spisak timova**: otvara drugi tvoj tim.
-- **Promeni lozinku**: unesi **Trenutna lozinka**, pa novu dva puta. Na ovom uređaju prijava ostaje, a ostali uređaji se odjavljuju.
-- **Odjavi se**: odjava na ovom uređaju.
+![Tvoj profil](../images/sr-Latn/profile.png)
+
+### Ime i lozinka
+
+Promeni ime sa **Sačuvaj ime**. Da promeniš lozinku, klikni na **Promeni lozinku**, upiši **Trenutna lozinka** i novu lozinku dva puta. Promena te odjavljuje na drugim uređajima.
 
 ![Promena lozinke](../images/sr-Latn/change-password.png)
 
+### Google nalog
+
+> **Opciono.** Samo ako sajt ima prijavu preko Google naloga.
+
+Klikni na **Poveži Google nalog** da se prijaviš i Google nalogom. Može da se poveže samo Google nalog sa istom adresom imejla kao tvoj. Da bi ga odvezao, prvo ti treba lozinka.
+
+### Podsetnici na imejl
+
+> **Opciono.** Samo na sajtovima koji šalju imejl.
+
+Kada su **Podsetnici** uključeni, dobijaš imejl dan pre roka. **Isključi** ih isključuje.
+
+![Podsetnici na imejl](../images/sr-Latn/profile-reminders.png)
+
+### Google Calendar
+
+> **Opciono.** Samo za govornike i trenere.
+
+Klikni na **Poveži Google Calendar** da napraviš privatni link. Zatim klikni na **Dodaj u Google Calendar**, pa Google Calendar sam čita link, obično na nekoliko sati. Druge aplikacije za kalendar mogu da koriste isti link. Svako ko ima link vidi događaje, zato ga čuvaj za sebe. **Isključi link kalendara** ga gasi.
+
+![Deo za Google Calendar](../images/sr-Latn/profile-calendar.png)
+
+Za govornika, kalendar prikazuje rokove koje nije štiklirao i tvoje planirane turnire. Za trenera prikazuje rokove koje oba govornika nisu štiklirala i planirane turnire oba govornika.
+
+### Podeljeni materijali
+
+Treneri i administratori ovde nalaze link svoje stranice sa podeljenim materijalima. Vidi [deljenje](#podeli-materijale).
+
 ## Zaboravljena lozinka
 
-> **Opciono.** Samo na sajtovima koji šalju imejl. Inače zamoli administratora da ti da novu lozinku.
+> **Opciono.** Samo na sajtovima koji šalju imejl. Inače zatraži od administratora da je resetuje.
 
 1. Na stranici za prijavu klikni na **Zaboravljena lozinka?**.
-2. Unesi svoj imejl i klikni na **Pošalji link**.
-3. Otvori link iz imejla i izaberi novu lozinku.
 
-![Zahtev za novu lozinku](../images/sr-Latn/forgot.png)
+   ![Link za resetovanje lozinke](../images/sr-Latn/login-links.png)
+
+2. Upiši imejl kojim se prijavljuješ i klikni na **Pošalji link**.
+3. Otvori link iz imejla i izaberi **Nova lozinka**.
+
+![Traženje nove lozinke](../images/sr-Latn/forgot.png)
+
+Ako ne dobiješ imejl, pogledaj fasciklu neželjene pošte. Stranica kaže istu stvar bez obzira na to da li adresa ima nalog, da niko ne bi mogao da sazna ko ga ima.
 
 ---
 
-*Napisano za Debate tracker 1.17.2. Na slikama su izmišljene osobe i timovi.*
+*Napisano za Debate tracker 1.28.0. Na slikama su izmišljene osobe i timovi.*

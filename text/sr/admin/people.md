@@ -1,35 +1,27 @@
-## Osobe
+## Ljudi
 
-Većina ljudi sama pravi nalog. Osobe dodaješ samo kada one to ne mogu, a menjaš uloge, daješ nove lozinke i brišeš naloge.
+{{Control panel}} prikazuje sve koji imaju nalog. Svaki red ima ime, imejl i ulogu.
 
-![Spisak osoba](shot:a-people)
+![Spisak ljudi](shot:a-people)
 
 ### Dodaj osobu
 
 1. Klikni na {{Add person}}.
-2. Upiši {{Full name}} i {{Email}} i izaberi {{Role}}.
+2. Upiši ime i imejl i izaberi ulogu: govornik, trener ili administrator.
 3. Klikni na {{Save}}.
 
 ![Dodavanje osobe](shot:a-add-person)
 
-Sajt jednom prikazuje privremenu lozinku. Daj je toj osobi zajedno sa imejlom. Svoju lozinku bira pri prvoj prijavi.
+Osoba dobija privremenu lozinku. Prikaže se samo jednom, pa je daj njoj. Ona bira svoju kada se prijavi.
 
 ![Privremena lozinka](shot:a-temp-password)
 
-### Promeni ulogu ili ime
+### Izmena, reset ili brisanje
 
-Klikni na {{Edit}} u redu te osobe. Samo tako neko može da postane administrator.
+- {{Edit}}: menja ime, imejl ili ulogu. Samo ovo nekoga čini administratorom.
+- {{Reset password}}: pravi novu privremenu lozinku, odjavljuje osobu i odvezuje njen Google nalog.
+- {{Delete}}: briše nalog. Njeni govori i komentari se takođe brišu. Ako je u timu, prvo je zameni.
 
 ![Izmena osobe](shot:a-edit-person)
 
-### Nova lozinka
-
-Klikni na {{Reset password}} u redu te osobe, pa ponovo na {{Reset password}}. Osoba se odjavljuje i dobija novu privremenu lozinku, koja se tebi prikazuje jednom.
-
-![Davanje nove lozinke](shot:a-reset)
-
-> **Opciono.** Na sajtovima koji šalju imejl ljudi mogu sami da dobiju novu lozinku preko {{Forgot password?}}.
-
-### Obriši osobu
-
-Klikni na {{Delete}} u redu te osobe. Brišu se i njeni nivoi, govori, komentari i datumi završetka. Ako je trener ili govornik u nekom timu, prvo je zameni u tom timu.
+![Reset lozinke](shot:a-reset)

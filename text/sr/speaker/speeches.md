@@ -1,23 +1,13 @@
-## Čitaj svoje govore
+## Tvoji govori
 
-1. Otvori karticu {{Speeches}}.
-2. Klikni na jedan od govora pod {{Your newest speeches}} ili na turnir da vidiš sve njegove runde.
+Kartica {{Speeches}} prikazuje tvoje govore, najnovije prvo, zatim po turnirima. Klikni na turnir da vidiš njegove runde, a na rundu da otvoriš govor.
 
-![Kartica sa govorima](shot:s-speeches)
+![Govori po turnirima](shot:s-speeches)
 
-Turnir prikazuje runde redom, sa govorima oba govornika. Klikni na rundu da je otvoriš ili na {{All tournaments}} da se vratiš.
+![Runde turnira](shot:s-rounds)
 
-![Runde jednog turnira](shot:s-rounds)
+Otvoren govor prikazuje transkript. {{Edit notes}} menja tvoje beleške za samostalni rad, {{Edit details}} podatke o turniru, a {{Edit transcript}} ispravlja tekst. Samo ti možeš da obrišeš govor sa {{Delete}}. Trener može da menja beleške i transkript.
 
-### Jedan govor
+![Govor](shot:s-speech)
 
-Na vrhu su podaci o govoru, njegova dužina i broj reči u minuti. Ispod toga:
-
-- {{Self-study notes}}: tvoje beleške. Klikni na {{Write notes}} ili {{Edit notes}}.
-- {{Coach feedback}}: piše ga trener.
-- {{Edit details}}: promeni turnir, rundu, plasman ili tezu.
-- {{Edit transcript}}: ispravi greške u tekstu.
-- {{Copy}}: kopira ceo transkript.
-- {{Delete}}: briše govor, transkript i sve komentare. Ovo ne može da se poništi.
-
-![Beleške i dugmad jednog govora](shot:s-speech)
+Govor pripada tebi, a ne timu. Ako pređeš u drugi tim, tvoj novi partner i trener vide tvoje ranije govore, a stari se više ne prikazuju.

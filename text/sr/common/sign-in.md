@@ -1,13 +1,14 @@
 ## Prijava
 
-1. Otvori adresu svog [[Debate tracker]] sajta.
-2. Unesi {{Email}} (1) i {{Password}} (2), pa klikni na {{Sign in}} (3).
+Upiši svoj {{Email}} i {{Password}}, pa klikni na {{Sign in}}.
 
 ![Stranica za prijavu](shot:login)
 
-Ako sajt prikazuje dugme {{Continue with Google}} (4), možeš da se prijaviš i preko svog [[Google]] naloga. Prvi put biraš da li si govornik ili trener.
+Ako si zaboravio lozinku, klikni na {{Forgot password?}}.
 
-> **Opciono.** Dugme {{Continue with Google}} postoji samo ako je na sajtu uključena prijava preko [[Google]] naloga.
+![Drugi načini za prijavu](shot:login-links)
+
+> **Opciono.** {{Continue with Google}} te prijavljuje preko Google naloga, ako je tvoj nalog povezan sa njim. Vidi [svoj profil](#svoj-profil).
 
 ### Jezik i izgled
 

@@ -8,4 +8,4 @@ Your coach chooses the skills. You set your own level in each, from 1 to 10.
 
 ![Setting a level and adding a note](shot:s-skills)
 
-You see your partner's levels and notes too, but only you can change yours.
+You see your partner's levels and notes too, but only you can change yours. Each change of level is shown on your calendar.
