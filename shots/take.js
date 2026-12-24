@@ -45,7 +45,7 @@ async function take(browser, server, lang, shot, device) {
     if (device === 'desktop' && [].concat(shot.clip || []).includes('#dlg')) await p.setViewportSize({ width: 1280, height: 1100 }); // room for tall dialogs
     await p.addInitScript(css => document.addEventListener('DOMContentLoaded', () => { const s = document.createElement('style'); s.textContent = css; document.head.append(s); }), FLAT_CSS);
     await p.goto(server.url + '/' + (typeof shot.go === 'function' ? shot.go(h) : shot.go || ''));
-    await p.waitForSelector(shot.as ? '#nav:not([hidden]), #login' : '#login');
+    await p.waitForSelector(shot.wait || (shot.as ? '#nav:not([hidden]), #login' : '#login'));
     await settle(p);
     if (shot.do) { await shot.do(p, h); await settle(p); }
     await p.mouse.move(0, 0); await p.evaluate(() => document.activeElement?.blur());

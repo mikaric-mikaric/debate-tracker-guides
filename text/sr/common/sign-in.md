@@ -8,7 +8,7 @@ Ako si zaboravio lozinku, klikni na {{Forgot password?}}.
 
 ![Drugi načini za prijavu](shot:login-links)
 
-> **Opciono.** {{Continue with Google}} te prijavljuje preko Google naloga, ako je tvoj nalog povezan sa njim. Vidi [svoj profil](#svoj-profil).
+> **Opciono.** {{Continue with Google}} te prijavljuje preko Google naloga, ako je tvoj nalog povezan sa njim. Vidi [svoj profil](#tvoj-profil).
 
 ### Jezik i izgled
 

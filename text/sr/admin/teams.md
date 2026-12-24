@@ -11,4 +11,6 @@ Kontrolna tabla prikazuje svaki tim i grupu. Klikni na {{Create team or group}} 
 
 ![Pravljenje tima](shot:a-create-team)
 
-Naziv, trenera i učenike možeš kasnije da menjaš sa {{Edit}}, a da obrišeš sa {{Delete}}. Brisanje briše veštine, debate, materijale, teze, fajlove i napredak. Govornici i učenici zadržavaju naloge i govore.
+Naziv, trenera i govornike kasnije menjaš sa {{Edit}}. Administrator može tim da da drugom treneru: njegove debate, materijali, fajlovi i teze ostaju uz tim. Stavke koje su podeljene van tima prelaze na stranicu podeljenih materijala novog trenera.
+
+{{Delete}} briše tim i sve u njemu: veštine, debate, materijale, teze, fajlove i napredak. Govornici i učenici zadržavaju naloge i govore.

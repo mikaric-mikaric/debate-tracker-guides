@@ -1,10 +1,10 @@
-## Rezervne kopije i imejl
+## Rezervna kopija i imejl
 
-Server svaki dan čuva kopiju cele baze. Povremeno preuzmi jednu i čuvaj je na drugom mestu, za slučaj da se server izgubi. Sadrži naloge, napredak i transkripte, pa je čuvaj za sebe.
+Poslednji odeljak kontrolne table je {{Backup}}. Preuzima kopiju celog sajta: bazu, podešavanja i lozinke svih. Čuvaj je na bezbednom mestu i nikome je ne davaj.
 
-![Rezervna kopija i probni imejl](shot:a-backup)
+![Rezervna kopija](shot:a-backup)
 
-- {{Download backup}}: čuva bazu na tvoj računar.
-- {{Send me a test email}}: šalje probni imejl, da proveriš da podsetnici i linkovi za lozinku mogu da se pošalju.
+- {{Download backup}} pravi kopiju, a zatim se pojavi {{Save the file}}. Na sporom serveru može da potraje nekoliko minuta.
+- {{Send me a test email}} šalje probnu poruku, da proveriš da mogu da se šalju podsetnici i linkovi za lozinku.
 
-Ako imejl nije uključen, ljudi ne mogu sami da resetuju lozinku. Zamoli onoga ko vodi server da ga uključi.
+Bez imejla ljudi ne mogu sami da resetuju lozinku; ti je resetuješ u {{People}}. Podešavanje imejla i rezervnih kopija na serveru opisano je u [uputstvu za hosting](https://github.com/mikaric-mikaric/debate-tracker/blob/main/docs/hosting.md).

@@ -4,7 +4,7 @@ The {{Calendar}} tab shows two months at once. Each day has small marks for what
 
 ![The calendar](shot:s-calendar)
 
-1. The arrows go to the {{Previous month}} and the {{Next month}}. You can also choose a month and a year from the lists between them. {{Today}}, under them, goes back to this month.
+1. The arrows go to the {{Previous month}} and the {{Next month}}. You can also choose a month and a year from the lists between them.
 2. Click a day to see everything on it.
 3. That day's events show at the bottom of the right column.
 4. {{Add planned tournament}}: see below.

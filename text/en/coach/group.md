@@ -1,11 +1,13 @@
-## Progress in a group
+## Group progress
 
-In a group, you see one progress bar for the whole group. Under {{By student}}, you see a bar for each student.
+In a group, the progress bar at the top covers the whole group. Under **By student** you see a bar for each student.
 
-![The progress of a group](shot:k-group)
+![Group progress](shot:k-group)
 
 ![Progress by student](shot:k-group-students)
 
-Each debate or material also shows how many students have finished it. Students do not see each other's names here, only that they have finished something.
+Each debate or material also shows how many students have finished it. Students do not see each other's names here.
 
-For a group, the calendar works as it does for a team: you can add planned tournaments for each student from a list.
+Students can add files, and those files are visible to the whole group. You can change or delete them.
+
+The group's calendar works as in a team. To add a planned tournament for a student, pick the student in the list.

@@ -1,11 +1,13 @@
 # Debate tracker: uputstvo za govornike
 
-Debate tracker na jednom mestu čuva tvoj trening: veštine i njihove nivoe, debate za gledanje, materijale za učenje, teze za vežbu, materijale koje ti daje trener, tvoje govore sa transkriptima, kalendar i tajmer za vežbe.
+Debate tracker na jednom mestu čuva tvoj trening: veštine i njihove nivoe, debate za gledanje, materijale za učenje, teze za vežbu, tvoje govore sa transkriptima, kalendar i tajmer.
 
 Pripadaš jednoj od dve vrste grupa:
 
 - **Tim** ima jednog trenera i od 1 do 5 govornika, sa veštinama. U timu od dvoje vidiš "Ti" i "Partner".
-- **Grupa** je odeljenje: jedan trener i od 5 do 30 učenika. Svaki učenik vidi samo svoj napredak. Vidi [svoju grupu](#tvoja-grupa).
+- **Grupa** je odeljenje: jedan trener i od 5 do 30 učenika. Svaki učenik vidi samo sebe. Vidi [tvoju grupu](#tvoja-grupa).
+
+Tajmer i slanje govora možeš koristiti i bez naloga; vidi [bez naloga](#bez-naloga).
 
 Koraci ispod kažu "klikni"; na telefonu dodirni.
 
@@ -16,6 +18,7 @@ Koraci ispod kažu "klikni"; na telefonu dodirni.
 - [Prijava](#prijava)
 - [Izaberi lozinku](#izaberi-lozinku)
 - [Snalaženje](#snalaženje)
+- [Bez naloga](#bez-naloga)
 - [Pridruži se timu](#pridruži-se-timu)
 - [Stranica tvog tima](#stranica-tvog-tima)
 - [Pošalji govor](#pošalji-govor)
@@ -25,12 +28,12 @@ Koraci ispod kažu "klikni"; na telefonu dodirni.
 - [Debate i materijali](#debate-i-materijali)
 - [Oceni svoje veštine](#oceni-svoje-veštine)
 - [Vežba teza](#vežba-teza)
-- [Tajmer za govore](#tajmer-za-govore)
+- [Tajmer](#tajmer)
 - [Fajlovi za učenje](#fajlovi-za-učenje)
 - [Kalendar](#kalendar)
 - [Tvoja grupa](#tvoja-grupa)
 - [Takmičarski rezultati](#takmičarski-rezultati)
-- [Svoj profil](#svoj-profil)
+- [Tvoj profil](#tvoj-profil)
 - [Zaboravljena lozinka](#zaboravljena-lozinka)
 
 ## Napravi nalog
@@ -71,7 +74,7 @@ Ako si zaboravio lozinku, klikni na **Zaboravljena lozinka?**.
 
 ![Drugi načini za prijavu](../images/sr-Latn/login-links.png)
 
-> **Opciono.** **Nastavi preko Google naloga** te prijavljuje preko Google naloga, ako je tvoj nalog povezan sa njim. Vidi [svoj profil](#svoj-profil).
+> **Opciono.** **Nastavi preko Google naloga** te prijavljuje preko Google naloga, ako je tvoj nalog povezan sa njim. Vidi [svoj profil](#tvoj-profil).
 
 ### Jezik i izgled
 
@@ -95,9 +98,9 @@ Od sada se prijavljuješ novom lozinkom.
 
 Crna traka na vrhu svake stranice sadrži glavna dugmad. Na telefonu su poredana u dva ili tri reda.
 
-- **Jezik i izgled**: dugmad sa slovima i dugme sa mesecom ili suncem.
-- **Spisak timova**: otvara drugi tvoj tim ili grupu. Prikazuje se samo ako imaš više od jednog.
-- **Tvoje ime**: otvara [svoj profil](#svoj-profil).
+- **Jezik i izgled**: dugmad sa slovima i dugme sa mesecom ili suncem. Sajt pamti izbor na ovom uređaju.
+- **Spisak timova**: otvara drugi tim ili grupu u kojoj si. Prikazuje se samo ako imaš više od jednog.
+- **Tvoje ime**: otvara [svoj profil](#tvoj-profil).
 - **Napravi tim ili grupu**: za trenere.
 - **Kontrolna tabla**: za administratore.
 - **Odjavi se**: odjavljuje te na ovom uređaju.
@@ -114,6 +117,24 @@ Crna traka na vrhu svake stranice sadrži glavna dugmad. Na telefonu su poredana
 
 <img src="../images/sr-Latn/nav-admin.phone.png" alt="Traka za administratora (na telefonu)" width="260">
 
+## Bez naloga
+
+Nalog ti ne treba za tajmer i za slanje govora. Gornja traka tada ima logotip, dugmad za jezik i izgled, **Dodaj govor** i **Prijavi se**.
+
+![Gornja traka bez naloga](../images/sr-Latn/guest-nav.png)
+
+- **Tajmer** je prva stranica koju vidiš. To je isti [tajmer](#tajmer) kao na stranici tima.
+- **Dodaj govor** prima snimak, i opciono tvoje ime, naslov ili tezu. Server ga pretvara u tekst, a zatim briše snimak. Najviše 3 snimka gostiju mogu da čekaju istovremeno.
+
+  ![Slanje bez naloga](../images/sr-Latn/guest-upload.png)
+
+- Tvoj pregledač čuva kolačić koji ti vraća govore, do 400 dana posle tvoje poslednje posete. Samo taj pregledač ih može otvoriti. Ako obrišeš njegove kolačiće, više ne možeš da otvoriš one koje nisi podelio.
+- Govor možeš da preuzmeš kao tekstualni fajl, da kopiraš i da ga ispraviš.
+- **Podeli preko linka** omogućava svakome sa linkom da čita tekst i komentariše ga. **Prekini deljenje** gasi link; ponovo deljenje pravi novi. Možeš da obrišeš svaki komentar na svoj govor.
+- **Obriši** briše govor, njegov link i komentare.
+
+Ako se kasnije prijaviš, ovi govori se ne prebacuju na tvoj nalog. Ostaju u ovom pregledaču.
+
 ## Pridruži se timu
 
 Ne možeš sam da se pridružiš timu: dodaje te trener. Dok to ne uradi, sajt prikazuje **Još nema tima**.
@@ -128,35 +149,35 @@ Ako si u više timova ili grupa, izaberi je na spisku na vrhu stranice. Napredak
 
 ## Stranica tvog tima
 
-Otvori svoj tim sa spiska na vrhu stranice. Kartice su ispod trenera i govornika.
+Otvori svoj tim ili grupu sa spiska na vrhu stranice. Kartice su ispod imena tima.
 
 ![Kartice tima](../images/sr-Latn/s-team.png)
 
 <img src="../images/sr-Latn/s-team.phone.png" alt="Kartice tima (na telefonu)" width="260">
 
-- **Dodaj govor**: pošalji snimak koji se pretvara u tekst. Ova kartica se otvara prva.
+- **Dodaj govor**: pošalji snimak koji se pretvara u tekst. Ta kartica je uvek prva.
+- **Tajmer**: [tajmer](#tajmer) za vežbe. Ima dugme samo za sebe, pored **Dodaj govor**.
 - **Trening**: tvoje veštine, debate za gledanje i materijali za učenje.
 - **Govori**: transkripti tvojih govora i govora tvog partnera.
-- **Takmičenja**: tvoji rezultati sa sajta Debate Directory. Opciono: prikazuje se samo ako sajt traži rezultate.
-- **Kalendar**: turniri, govori sa treninga, rokovi i promene nivoa po danima.
+- **Takmičenja**: tvoji rezultati sa Debate Directory sajta. Opciono: prikazuje se samo ako sajt ima rezultate.
+- **Kalendar**: turniri, govori sa treninga, rokovi i promene nivoa, dan po dan.
 - **Teze**: teze za vežbu.
-- **Tajmer**: tajmer za vežbe.
-- **Literatura**: fajlovi od trenera.
+- **Literatura**: fajlovi od trenera i fajlovi koje dodaješ ti.
 
-Na telefonu se kartice pomeraju u stranu. Iste kartice su i u grupi, sa tvojim napretkom.
+Ostale kartice mogu biti u drugačijem redosledu: taj redosled za sve postavlja administrator. Na užem ekranu se red kartica pomera u stranu, sa strelicama na krajevima.
 
 ## Pošalji govor
 
-Otvori karticu **Dodaj govor**. Pošalji snimak jednog govora: audio ili video do 200 MB. Ako je video veći, koristi audio fajl.
+Otvori karticu **Dodaj govor**. Pošalji jedan govor: snimak do 200 MB i 30 minuta.
 
 1. Klikni na polje za fajl i izaberi snimak.
-2. Popuni podatke. Sva polja su opciona i možeš ih menjati kasnije: turnir i njegov datum, runda, tvoja pozicija, rezultat, poeni, teza i jezik na kom si govorio.
+2. Popuni šta znaš. Sva polja su opciona i možeš ih menjati kasnije: turnir i njegov datum, rundu, poziciju, rezultat, poene, tezu i jezik na kom si govorio.
 3. Napiši **Beleške za samostalni rad** ako želiš. Vide ih samo ti i tvoj tim.
 4. Klikni na **Pošalji**.
 
 ![Slanje govora](../images/sr-Latn/s-upload.png)
 
-Transkript je obično gotov za nekoliko minuta. Snimak se zatim briše sa servera; transkript ostaje. Tvoj tim može da ga čita i ostavlja komentare.
+Transkript je obično gotov za nekoliko minuta. Snimak se zatim briše sa servera; transkript ostaje. Tvoj tim može da ga čita i komentariše.
 
 ## Tvoji govori
 
@@ -194,15 +215,15 @@ Govor može da podeli samo ti (ili administrator). Otvori ga i klikni na **Podel
 
 - **Samo tim**: niko van tima ne vidi govor. To je podrazumevano.
 - **Svako ko ima link**: ljudi bez naloga mogu da ga otvore.
-- Samo ljudi prijavljeni na sajt, sa linkom.
+- **Samo prijavljeni na ovom sajtu, preko linka**: svako ko ima nalog na sajtu, u bilo kojoj ulozi, posle prijave.
 
 ![Deljenje govora](../images/sr-Latn/s-share.png)
 
 Podeljeni govor prikazuje podatke i transkript. Nikada ne prikazuje tvoje beleške za samostalni rad ni komentare tima.
 
-Uz **Komentari posetilaca** uključeno, ljudi koji čitaju govor mogu i da komentarišu. Gosti upisuju ime; ljudi prijavljeni na sajt koriste svoje. Možeš da obrišeš bilo koji od tih komentara.
+Uz **Komentari posetilaca** uključeno, ljudi koji čitaju govor mogu da komentarišu. Gosti upisuju ime; ljudi prijavljeni na sajt koriste svoje. Možeš da obrišeš bilo koji komentar. Jedna adresa ili nalog može da doda 10 komentara za 15 minuta.
 
-**Novi link** gasi stari link i pravi novi. Pošalji novi ljudima koji treba i dalje da čitaju govor.
+**Novi link** gasi stari link i pravi novi. **Prekini deljenje** gasi deljenje u potpunosti.
 
 ## Debate i materijali
 
@@ -237,53 +258,57 @@ Vidiš i partnerove nivoe i beleške, ali samo ti možeš da menjaš svoje. Svak
 
 ## Vežba teza
 
-Kartica **Teze** sadrži teze koje trener ili tim žele da vežbaš. Svi u timu vide istu listu, a svaka teza ima info slajd ako treba.
+Kartica **Teze** sadrži teze za vežbu. Polje **Poreklo** bira odakle dolaze:
 
-![Lista teza](../images/sr-Latn/s-motions.png)
+- **Debate Directory** (podrazumevano): teze sa turnira na Debate Directory sajtu, najnovije prvo, sa vrstama teza. Možeš da filtriraš po vrsti ili da pretražuješ.
+- **Od trenera**: teze tima koje dodaje trener.
+- **Moji govori**: teze tvojih govora.
 
-- Pretraži listu ili filtriraj po kategoriji, nivou i formatu.
-- Klikni na **Nasumična teza** da dobiješ jednu tezu nasumično. Prikaže se uvećana, sa info slajdom.
-- Klikni na **Pripremi** kod bilo koje teze da je pripremiš uz odbrojavanje.
-- Kada si vežbao tezu, štikliraj je. Trener vidi koliko vas je vežbalo.
+![Teze](../images/sr-Latn/s-motions.png)
 
-![Nasumična teza](../images/sr-Latn/s-motion-random.png)
+- **Nasumična teza** bira jednu tezu sa liste koju vidiš i prikazuje je uvećanu, sa info slajdom.
+- **Teška teza** bira vrstu teze u kojoj si lošiji nego što se očekuje, prema Debate Directory sajtu. Dugme je isključeno, sa kratkim objašnjenjem, kada nema takvih podataka.
+- **Pripremi** kod teze je prikazuje uvećanu, sa odbrojavanjem od 15 ili 30 minuta. **Pokreni**, **Pauziraj** i **Vrati na početak** upravljaju njime.
 
-U grupi vidiš samo svoje oznake.
+![Nasumična teza, pripremljena](../images/sr-Latn/s-motion-random.png)
 
-## Tajmer za govore
+Kada si vežbao tezu, štikliraj je. Vidiš samo svoja štikliranja; trener vidi koliko vas je vežbalo.
 
-Svaki tim i grupa ima karticu **Tajmer** za vežbe. Izaberi format, pa tajmer prolazi kroz govore redom.
+## Tajmer
+
+Svaka stranica tima i grupe ima dugme **Tajmer** za vežbe, pored **Dodaj govor**. Tajmer je i na prvoj stranici bez naloga. Izaberi format, pa tajmer prolazi kroz govore redom.
 
 ![Tajmer](../images/sr-Latn/s-timer.png)
 
-| Format | Govori |
-|---|---|
-| Britanski parlamentarni | PM, LO, DPM, DLO, MG, MO, GW, OW, po 7 minuta |
-| Svetske škole | Tri govornika za svaku stranu, po 8 minuta; zatim replike, 4 minuta |
-| Azijski parlamentarni | PM, LO, DPM, DLO, GW, OW, po 7 minuta; zatim replike, 4 minuta |
-| Lincoln-Douglas | AC 6, CX 3, NC 7, CX 3, 1AR 4, NR 6, 2AR 3 minuta, sa 4 minuta pripreme za svaku stranu |
-| Javni forum | Konstruktivi 4, unakrsno 3, opovrgavanja 4, unakrsno 3, rezimei 3, velika unakrsna 3, završni fokus 2 minuta, sa 3 minuta pripreme za svaki tim |
-| Prilagođeno | Jedan govor od 1 do 60 minuta |
+| Format | Govori | Pitanja (POI) |
+|---|---|---|
+| Britanski parlamentarni | PM, LO, DPM, DLO, MG, MO, GW, OW, po 7 minuta | Od 1:00 do 6:00 |
+| Svetske škole | Tri govornika za svaku stranu, po 8 minuta; zatim replike, po 4 minuta | Od 1:00 do 7:00, u replikama nema |
+| Azijski parlamentarni | PM, LO, DPM, DLO, GW, OW, po 7 minuta; zatim replike, po 4 minuta | Od 1:00 do 6:00, u replikama nema |
+| Lincoln-Douglas | AC 6, CX 3, NC 7, CX 3, 1AR 4, NR 6, 2AR 3 minuta; 4 minuta pripreme za svaku stranu | Nema |
+| Javni forum | Konstruktivi 4, unakrsno 3, opovrgavanja 4, unakrsno 3, rezimei 3, velika unakrsna 3, završni fokus 2 minuta; 3 minuta pripreme za svaki tim | Nema |
+| Po izboru | Jedan govor od 1 do 60 minuta, sa zaštićenim prvim i poslednjim minutom ili bez njih | Između zaštićenih minuta |
 
 - **Broji unapred** prikazuje vreme koje je prošlo. **Broji unazad** prikazuje preostalo vreme, a zatim prekoračenje. Izbor se pamti na ovom uređaju.
 - Formati sa pitanjima prikazuju kada su pitanja dozvoljena, a kada je vreme zaštićeno.
-- Zvona zvone kada počne i završi zaštićeno vreme, na kraju govora i kada istekne vreme milosti. **Utišaj zvona** ih isključuje na ovom uređaju.
-- Pripremno vreme ima svoje **Pokreni** za svaku stranu.
-- Tasteri: Space pokreće i pauzira, N ide na sledeći govor, P na prethodni.
+- Zvona: jedno kada zaštićeno vreme završi i kada ponovo počne, dva na kraju govora, tri kada istekne vreme milosti od 15 sekundi. **Utišaj zvona** ih isključuje na ovom uređaju.
+- Pitanja: dok su dozvoljena, **Pitanja (POI) dozvoljena** je dugme. Pritisni ga da odbrojiš 15 sekundi za jedno pitanje; dugme treperi kada istekne. Ponovo pritisni da zaustaviš odbrojavanje.
+- Pripremno vreme ima svoje **Pokreni** za svaku stranu. Istovremeno se priprema samo jedna strana.
+- Tasteri: Space pokreće i pauzira, N ide na sledeći govor, P na prethodni. Ne rade dok kucaš u polju.
 
-Tajmer meri vreme po satu računara, pa ostaje tačan kada je stranica u pozadini. Ništa se ne čuva na serveru.
+Tajmer meri vreme po satu računara, pa ostaje tačan kada je stranica u pozadini. Radi i dok gledaš druge kartice istog tima, a staje kada zatvoriš ili osvežiš stranicu. Ništa se ne čuva na serveru.
 
 ## Fajlovi za učenje
 
-Kartica **Literatura** sadrži fajlove od trenera: PDF, Markdown ili tekstualne fajlove, na primer uputstvo za sudije ili obrazac za povratnu informaciju. Svaki fajl ima naslov i ponekad belešku.
+Kartica **Literatura** sadrži fajlove koji su namenjeni tebi: PDF, Markdown (`.md`) ili tekstualne (`.txt`) fajlove do 20 MB, sa naslovom i opisom. Većinu daje trener. I ti možeš da dodaš svoje, i oni se odmah pokazuju.
 
 ![Literatura](../images/sr-Latn/s-refs.png)
 
-Klikni na **Čitaj** da pročitaš Markdown ili tekstualni fajl na stranici, ili na **Preuzmi** da ga sačuvaš. PDF se otvara u pregledaču.
+- Klikni na **Čitaj** da otvoriš Markdown ili tekstualni fajl na stranici, ili na **Preuzmi** da ga sačuvaš. PDF se otvara u pregledaču.
+- Ko sme da menja Markdown ili tekstualni fajl, može da izmeni njegov tekst: klikni na **Izmeni tekst** u spisku, ili na **Izmeni** kada je fajl otvoren. Urednik ima **Piši** i **Pregled**. **Sačuvaj** čuva izmene; **Odbaci izmene** ih odbacuje.
+- Trener bira kada se fajl pojavi tebi: odmah, od nekog datuma ili tek kada završiš debatu ili materijal. Fajlovi koje još ne možeš da vidiš se ne prikazuju.
 
 ![Čitanje fajla](../images/sr-Latn/s-ref-read.png)
-
-Trener bira kada se svaki fajl pojavi tebi. Fajl se može pojaviti od nekog datuma ili tek kada završiš debatu ili materijal. Fajlovi koji tebi još nisu dostupni se ne prikazuju.
 
 ## Kalendar
 
@@ -291,7 +316,7 @@ Kartica **Kalendar** prikazuje dva meseca odjednom. Svaki dan ima male oznake za
 
 ![Kalendar](../images/sr-Latn/s-calendar.png)
 
-1. Strelice vode na **Prethodni mesec** i **Sledeći mesec**. Mesec i godinu možeš da izabereš i sa listi između njih. **Danas**, ispod njih, vraća na ovaj mesec.
+1. Strelice vode na **Prethodni mesec** i **Sledeći mesec**. Mesec i godinu možeš da izabereš i sa listi između njih.
 2. Klikni na dan da vidiš sve što je tada bilo.
 3. Događaji tog dana su na dnu desne kolone.
 4. **Dodaj planirani turnir**: vidi ispod.
@@ -313,7 +338,7 @@ Da ga izmeniš ili ukloniš, klikni na njegov dan, pa na **Izmeni** ili **Obriš
 
 ![Planirani turnir na svom danu](../images/sr-Latn/s-plan-day.png)
 
-> **Opciono.** Kalendar može da se doda i u Google Calendar. Vidi [svoj profil](#svoj-profil).
+> **Opciono.** Kalendar može da se doda i u Google Calendar. Vidi [svoj profil](#tvoj-profil).
 
 ## Tvoja grupa
 
@@ -321,7 +346,8 @@ Grupa je odeljenje sa jednim trenerom i od 5 do 30 učenika. Nema veštine.
 
 - Dobijaš iste debate, materijale, teze i fajlove kao i svi u grupi.
 - Vidiš samo sebe: svoja štiklirana stanja, napredak, vežbane teze i planirane turnire. Vidiš koliko učenika ima, ali ne i njihova imena.
-- Učenici ne vide govore jedni drugih.
+- Učenici ne čitaju međusobno govore.
+- Fajlovi koje doda učenik vide svi u grupi, sa imenom učenika koji ih je dodao.
 
 ![Grupa, kako je vidi učenik](../images/sr-Latn/s-group.png)
 
@@ -333,9 +359,9 @@ Kartica **Takmičenja** prikazuje rezultate svakog govornika sa Debate Directory
 
 ![Tvoji rezultati](../images/sr-Latn/s-record.png)
 
-## Svoj profil
+## Tvoj profil
 
-Klikni na svoje ime na vrhu stranice da otvoriš profil. Ima ove delove.
+Klikni na svoje ime na vrhu stranice da otvoriš profil.
 
 ![Tvoj profil](../images/sr-Latn/profile.png)
 
@@ -347,9 +373,9 @@ Promeni ime sa **Sačuvaj ime**. Da promeniš lozinku, klikni na **Promeni lozin
 
 ### Google nalog
 
-> **Opciono.** Samo ako sajt ima prijavu preko Google naloga.
+> **Opciono.** Samo na sajtovima sa prijavom preko Google naloga.
 
-Klikni na **Poveži Google nalog** da se prijaviš i Google nalogom. Može da se poveže samo Google nalog sa istom adresom imejla kao tvoj. Da bi ga odvezao, prvo ti treba lozinka.
+Klikni na **Poveži Google nalog** da se prijaviš i preko Google naloga. Može da se poveže samo Google nalog sa istom adresom imejla kao tvoj. Pre nego što ga odvezeš, treba ti lozinka.
 
 ### Podsetnici na imejl
 
@@ -363,15 +389,27 @@ Kada su **Podsetnici** uključeni, dobijaš imejl dan pre roka. **Isključi** ih
 
 > **Opciono.** Samo za govornike i trenere.
 
-Klikni na **Poveži Google Calendar** da napraviš privatni link. Zatim klikni na **Dodaj u Google Calendar**, pa Google Calendar sam čita link, obično na nekoliko sati. Druge aplikacije za kalendar mogu da koriste isti link. Svako ko ima link vidi događaje, zato ga čuvaj za sebe. **Isključi link kalendara** ga gasi.
+Klikni na **Poveži Google Calendar** da napraviš privatni link. Zatim klikni na **Dodaj u Google Calendar**. Google Calendar sam čita link, obično na nekoliko sati. Druge aplikacije za kalendar mogu da koriste isti link. Svako ko ima link vidi ove događaje, zato ga čuvaj za sebe. **Isključi link kalendara** ga gasi.
 
 ![Deo za Google Calendar](../images/sr-Latn/profile-calendar.png)
 
-Za govornika, kalendar prikazuje rokove koje nije štiklirao i tvoje planirane turnire. Za trenera prikazuje rokove koje oba govornika nisu štiklirala i planirane turnire oba govornika.
+Za govornika, kalendar prikazuje rokove koje nije štiklirao i njegove planirane turnire. Za trenera prikazuje rokove koje nisu svi završili i planirane turnire njegovih učenika.
 
 ### Podeljeni materijali
 
 Treneri i administratori ovde nalaze link svoje stranice sa podeljenim materijalima. Vidi [deljenje](#podeli-materijale).
+
+### Obriši nalog
+
+> **Pažnja.** Ovo se ne može poništiti.
+
+Skroluj do dna i klikni na **Obriši nalog**. Upiši lozinku (ako si se prijavio samo preko Google naloga, upiši imejl). Dugme radi tek nekoliko sekundi posle otvaranja polja.
+
+![Brisanje naloga](../images/sr-Latn/profile-delete.png)
+
+- Govornikovi govori, beleške, komentari, štikliranja, nivoi veština, planirani turniri i rezultati se brišu. Napušta svoje timove; tim u kome više nikoga nema se briše.
+- Trenerovi timovi i grupe se brišu, sa njihovim debatama, materijalima, fajlovima za učenje i tezama. Njihovi učenici zadržavaju naloge i govore.
+- Poslednji administrator ne može da obriše svoj nalog.
 
 ## Zaboravljena lozinka
 
@@ -390,4 +428,4 @@ Ako ne dobiješ imejl, pogledaj fasciklu neželjene pošte. Stranica kaže istu 
 
 ---
 
-*Napisano za Debate tracker 1.28.0. Na slikama su izmišljene osobe i timovi.*
+*Napisano za Debate tracker 1.36.0. Na slikama su izmišljene osobe i timovi.*

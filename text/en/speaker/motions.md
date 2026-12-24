@@ -1,14 +1,17 @@
 ## Practise motions
 
-The {{Motions}} tab has motions your coach or your team wants you to practise. Everyone in the team sees the same list, and each motion has an info slide if it needs one.
+The **Motions** tab has the motions to practise. The **Origin** box chooses where they come from:
 
-![The list of motions](shot:s-motions)
+- **Debate Directory** (the default): motions from tournaments on [[Debate Directory]], newest first, with their motion types. Filter them by type, or search.
+- **From your coach**: the team's own motion bank. Your coach adds them.
+- **My speeches**: the motions of your own speeches.
 
-- Search the list, or filter by category, level and format.
-- Click {{Random motion}} to get one motion at random. It is shown large, with its info slide.
-- Click {{Prepare}} on any motion to prepare it with the timer's preparation countdown.
-- When you have practised a motion, tick it. Your coach sees how many of you have practised it.
+![Motions](shot:s-motions)
 
-![A random motion](shot:s-motion-random)
+- **Random motion** picks one motion from the list you see, and shows it large with its info slide.
+- **Tough motion** picks a type that you do worse in than expected on [[Debate Directory]]. It is switched off, with a short note, when there is no such data.
+- **Prepare** on a motion shows it large, with a countdown of 15 or 30 minutes. **Start**, **Pause** and **Reset** control it.
 
-In a group, you see only your own marks.
+![A random motion, prepared](shot:s-motion-random)
+
+When you have practised a motion, tick it. You see only your own ticks; your coach sees how many of the team practised it.

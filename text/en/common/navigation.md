@@ -1,16 +1,16 @@
-## Find your way around
+## Navigation
 
-The black bar at the top of every page holds the main buttons. On a phone, they sit in two or three rows.
+The black bar at the top of every page has the main buttons. On a phone they sit in two or three rows.
 
-- **Language and theme**: the letter buttons and the moon or sun button.
-- **Team list**: opens another of your teams or groups. It shows only if you have more than one.
+- **Language and theme**: the letter buttons, and the moon or sun button for dark or light colours. The site remembers your choice in this browser.
+- **Team list**: opens another team or group you belong to. It shows only when you have more than one.
 - **Your name**: opens [your profile](#your-profile).
 - {{Create team or group}}: for coaches.
 - {{Control panel}}: for admins.
 - {{Sign out}}: signs you out on this device.
 
-![The bar for a speaker](shot:nav)
+![Speaker bar](shot:nav)
 
-![The bar for a coach](shot:nav-coach)
+![Coach bar](shot:nav-coach)
 
-![The bar for an admin](shot:nav-admin)
+![Admin bar](shot:nav-admin)

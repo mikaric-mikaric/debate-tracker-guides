@@ -1,9 +1,9 @@
-# Debate tracker: Admin guide
+# Debate tracker: user guide for admins
 
-As an admin you can do everything a coach can, in every team and group, and you have the {{Control panel}}. Only admins can make accounts for people, reset passwords, change the default skills and make backups.
+An admin can do everything a coach can, in every team and group, and has the **Control panel**. Only admins create accounts for people, reset passwords, set the default skills and the tab order, look after guests' speeches and make backups.
 
-The steps below say "click"; on a phone, tap.
+The steps say "click"; on a phone, tap.
 
-![The control panel](shot:a-panel)
+![Control panel](shot:a-panel)
 
-The control panel has these parts: people, teams and groups, default skills, and the backup. You can also open any team from the list at the top of the page.
+The control panel has these parts: people, teams and groups, default skills, tab order, guest speeches and backup. Any team can also be opened from the list at the top of the page.

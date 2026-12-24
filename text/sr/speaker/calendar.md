@@ -4,7 +4,7 @@ Kartica {{Calendar}} prikazuje dva meseca odjednom. Svaki dan ima male oznake za
 
 ![Kalendar](shot:s-calendar)
 
-1. Strelice vode na {{Previous month}} i {{Next month}}. Mesec i godinu možeš da izabereš i sa listi između njih. {{Today}}, ispod njih, vraća na ovaj mesec.
+1. Strelice vode na {{Previous month}} i {{Next month}}. Mesec i godinu možeš da izabereš i sa listi između njih.
 2. Klikni na dan da vidiš sve što je tada bilo.
 3. Događaji tog dana su na dnu desne kolone.
 4. {{Add planned tournament}}: vidi ispod.
@@ -26,4 +26,4 @@ Da ga izmeniš ili ukloniš, klikni na njegov dan, pa na {{Edit}} ili {{Delete}}
 
 ![Planirani turnir na svom danu](shot:s-plan-day)
 
-> **Opciono.** Kalendar može da se doda i u Google Calendar. Vidi [svoj profil](#svoj-profil).
+> **Opciono.** Kalendar može da se doda i u Google Calendar. Vidi [svoj profil](#tvoj-profil).

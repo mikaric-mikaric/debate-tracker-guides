@@ -12,15 +12,15 @@
 
 ![Dodavanje osobe](shot:a-add-person)
 
-Osoba dobija privremenu lozinku. Prikaže se samo jednom, pa je daj njoj. Ona bira svoju kada se prijavi.
+Osoba dobija privremenu lozinku. Prikaže se samo jednom, pa je daj njoj. Ona bira svoju kada se prvi put prijavi.
 
 ![Privremena lozinka](shot:a-temp-password)
 
 ### Izmena, reset ili brisanje
 
-- {{Edit}}: menja ime, imejl ili ulogu. Samo ovo nekoga čini administratorom.
-- {{Reset password}}: pravi novu privremenu lozinku, odjavljuje osobu i odvezuje njen Google nalog.
-- {{Delete}}: briše nalog. Njeni govori i komentari se takođe brišu. Ako je u timu, prvo je zameni.
+- {{Edit}}: menja ime, imejl ili ulogu.
+- {{Reset password}}: pravi novu privremenu lozinku, odjavljuje osobu i odvezuje njen Google nalog i link kalendara.
+- {{Delete}}: briše nalog, sa njenim govorima i komentarima. Ako je u timu, prvo je zameni.
 
 ![Izmena osobe](shot:a-edit-person)
 

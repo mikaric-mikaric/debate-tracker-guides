@@ -1,16 +1,16 @@
 ## Stranica tvog tima
 
-Otvori svoj tim sa spiska na vrhu stranice. Kartice su ispod trenera i govornika.
+Otvori svoj tim ili grupu sa spiska na vrhu stranice. Kartice su ispod imena tima.
 
 ![Kartice tima](shot:s-team)
 
-- {{Upload speech}}: pošalji snimak koji se pretvara u tekst. Ova kartica se otvara prva.
+- {{Upload speech}}: pošalji snimak koji se pretvara u tekst. Ta kartica je uvek prva.
+- {{Timer}}: [tajmer](#tajmer) za vežbe. Ima dugme samo za sebe, pored {{Upload speech}}.
 - {{Training}}: tvoje veštine, debate za gledanje i materijali za učenje.
 - {{Speeches}}: transkripti tvojih govora i govora tvog partnera.
-- {{Competition record}}: tvoji rezultati sa sajta [[Debate Directory]]. Opciono: prikazuje se samo ako sajt traži rezultate.
-- {{Calendar}}: turniri, govori sa treninga, rokovi i promene nivoa po danima.
+- {{Competition record}}: tvoji rezultati sa [[Debate Directory]] sajta. Opciono: prikazuje se samo ako sajt ima rezultate.
+- {{Calendar}}: turniri, govori sa treninga, rokovi i promene nivoa, dan po dan.
 - {{Motions}}: teze za vežbu.
-- {{Timer}}: tajmer za vežbe.
-- {{References}}: fajlovi od trenera.
+- {{References}}: fajlovi od trenera i fajlovi koje dodaješ ti.
 
-Na telefonu se kartice pomeraju u stranu. Iste kartice su i u grupi, sa tvojim napretkom.
+Ostale kartice mogu biti u drugačijem redosledu: taj redosled za sve postavlja administrator. Na užem ekranu se red kartica pomera u stranu, sa strelicama na krajevima.
